@@ -48,8 +48,8 @@ colour used only for status, selection, and real actions. It renders through the
 Windows-native WebView2 with the system variable font, in dark mode.
 
 - **Capability-gated** — each device shows only the controls it actually
-  supports (battery for wireless, DPI and stages for mice, lighting and polling
-  where present); nothing is fabricated.
+  supports (battery where readable, DPI and stages for mice, lighting and
+  polling where present); nothing is fabricated.
 - **Accessible** — WCAG 2.2 AA contrast, always-visible keyboard focus, honours
   `prefers-reduced-motion` and `prefers-contrast`, and never signals state by
   colour alone.
@@ -68,6 +68,8 @@ code change (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 | Razer DeathAdder V2 | `0x0084` | Mouse | ✓ | 100–20000 | ✓ | — |
 | Razer DeathAdder V2 Mini | `0x008C` | Mouse | ✓ | 100–8500 | ✓ | — |
 | Razer Basilisk V3 | `0x0099` | Mouse | ✓ | 100–26000 | ✓ | — |
+| Razer Viper Ultimate (wired) | `0x007A` | Mouse | ✓ | 100–20000 | ✓ | ✓ |
+| Razer Viper Ultimate (wireless) | `0x007B` | Mouse | ✓ | 100–20000 | ✓ | ✓ |
 | Razer BlackWidow V3 | `0x024E` | Keyboard | ✓ | — | ✓ | — |
 
 Don't see your device? [Adding it](CONTRIBUTING.md#adding-support-for-a-new-device)

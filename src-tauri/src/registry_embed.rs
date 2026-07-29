@@ -19,6 +19,8 @@ pub fn embedded_registry() -> Registry {
         include_str!("../../devices/blackwidow-v3.toml"),
         include_str!("../../devices/deathadder-v2-mini.toml"),
         include_str!("../../devices/deathadder-v2.toml"),
+        include_str!("../../devices/viper-ultimate-wired.toml"),
+        include_str!("../../devices/viper-ultimate-wireless.toml"),
     ];
 
     let mut registry = Registry::new();
@@ -40,7 +42,7 @@ mod tests {
     #[test]
     fn embedded_registry_parses_all_sources() {
         let reg = embedded_registry();
-        assert_eq!(reg.devices().len(), 4, "one of the devices/*.toml sources failed to parse");
+        assert_eq!(reg.devices().len(), 6, "one of the devices/*.toml sources failed to parse");
     }
 
     #[test]
@@ -51,6 +53,21 @@ mod tests {
             .expect("DeathAdder V2 Mini (dev machine's attached device) must be embedded");
         assert_eq!(def.name, "Razer DeathAdder V2 Mini");
         assert!(!def.capabilities.battery, "wired device must not advertise battery");
+    }
+
+    #[test]
+    fn embedded_registry_includes_viper_ultimate_transports() {
+        let reg = embedded_registry();
+        let wired = reg
+            .find_by_pid(0x007A)
+            .expect("Viper Ultimate wired transport must be embedded");
+        let wireless = reg
+            .find_by_pid(0x007B)
+            .expect("Viper Ultimate wireless transport must be embedded");
+        assert!(!wired.wireless);
+        assert!(wireless.wireless);
+        assert!(wired.capabilities.battery);
+        assert!(wireless.capabilities.battery);
     }
 
     #[test]
