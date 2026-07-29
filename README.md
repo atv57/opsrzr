@@ -27,8 +27,8 @@ directly over USB HID, so there is no daemon, no account, and no telemetry.
   DPI-stages editor (2 to 5 stages) that writes to the device as you edit, so
   the physical DPI button cycles your current presets.
 - **Polling rate** — 125 / 500 / 1000 Hz.
-- **Battery** — level and charging state in the tray tooltip and the app, with
-  a low-battery notification (for wireless devices).
+- **Battery** — level and charging state in the app, tray tooltip, and dynamic
+  Windows taskbar/system-tray icons, with a low-battery notification.
 - **Profiles** — named settings saved as JSON under
   `%APPDATA%\dev.opsrzr.app\profiles`, reapplied automatically when a device
   connects. Settings persist to onboard memory (VARSTORE) where the device
