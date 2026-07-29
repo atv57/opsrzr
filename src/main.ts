@@ -27,6 +27,7 @@ interface DeviceInfo {
   name: string;
   usbPid: number;
   deviceType: DeviceType;
+  wireless: boolean;
   capabilities: Capabilities;
   connected: boolean;
   dpiMin: number | null;

@@ -48,6 +48,7 @@ pub struct DeviceInfoDto {
     pub name: String,
     pub usb_pid: u16,
     pub device_type: DeviceType,
+    pub wireless: bool,
     pub capabilities: CapabilitiesDto,
     pub connected: bool,
     /// Inclusive DPI range for the mouse page's slider, when the device is a
@@ -55,8 +56,8 @@ pub struct DeviceInfoDto {
     pub dpi_min: Option<u16>,
     pub dpi_max: Option<u32>,
     /// Last known battery reading. Always `None` for devices whose registry
-    /// capabilities don't advertise battery support (e.g. wired-only mice),
-    /// even if a stale cached reading were somehow present.
+    /// capabilities don't advertise battery support, even if a stale cached
+    /// reading were somehow present.
     pub battery: Option<BatteryDto>,
 }
 
@@ -84,6 +85,7 @@ pub fn device_info_dto(
         name: def.name.clone(),
         usb_pid: def.usb_pid,
         device_type: def.device_type,
+        wireless: def.wireless,
         capabilities: capabilities_dto(&def.capabilities),
         connected,
         dpi_min: def.dpi_min,
@@ -121,6 +123,7 @@ mod tests {
             usb_pid = "0x0085"
             device_type = "mouse"
 
+            wireless = true
             [capabilities]
             lighting = true
             dpi = true
@@ -140,6 +143,7 @@ mod tests {
         assert_eq!(dto.device_type, DeviceType::Mouse);
         assert_eq!(dto.capabilities, capabilities_dto(&def.capabilities));
         assert!(dto.connected);
+        assert!(!dto.wireless);
     }
 
     #[test]
@@ -189,6 +193,7 @@ mod tests {
         assert_eq!(value["usbPid"], serde_json::json!(0x0085));
         assert_eq!(value["deviceType"], serde_json::json!("mouse"));
         assert_eq!(value["connected"], serde_json::json!(true));
+        assert_eq!(value["wireless"], serde_json::json!(true));
         assert_eq!(value["battery"]["levelPercent"], serde_json::json!(77));
         assert_eq!(value["battery"]["charging"], serde_json::json!(true));
 
