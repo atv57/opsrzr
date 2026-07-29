@@ -13,6 +13,7 @@ use std::time::Duration;
 use serde::Serialize;
 use tauri::{AppHandle, Emitter, Manager};
 
+use crate::battery::{poll_once as poll_batteries, update_battery_surfaces};
 use crate::device_manager::DeviceManager;
 use crate::tray::update_tray_tooltip;
 
@@ -47,10 +48,10 @@ struct DevicePidPayload {
 /// for that cycle — the thread keeps running either way so an unplug/replug
 /// is always caught on the next tick.
 ///
-/// On any change (connect or disconnect) the tray tooltip is refreshed from
-/// the manager's current open-device set, so a battery-less (wired) device
-/// shows up in the tooltip immediately instead of only ever being covered by
-/// the battery-poll loop (which skips battery-less devices entirely).
+/// On any change (connect or disconnect), the tray tooltip and Windows taskbar
+/// battery indicator are refreshed from the manager's current open-device set.
+/// Newly connected battery devices are polled immediately rather than waiting
+/// for the background battery loop's next 60-second interval.
 pub fn spawn_hotplug_thread(app: AppHandle) {
     thread::spawn(move || loop {
         thread::sleep(POLL_INTERVAL);
@@ -59,7 +60,9 @@ pub fn spawn_hotplug_thread(app: AppHandle) {
         let diff = mgr.rescan();
 
         if !diff.connected.is_empty() || !diff.disconnected.is_empty() {
-            update_tray_tooltip(&app, &mgr.tooltip_devices());
+            let tooltip_devices = mgr.tooltip_devices();
+            update_tray_tooltip(&app, &tooltip_devices);
+            update_battery_surfaces(&app, &tooltip_devices);
         }
 
         // Apply-on-connect: reapply the active profile to freshly-connected
@@ -67,6 +70,7 @@ pub fn spawn_hotplug_thread(app: AppHandle) {
         // reflects the applied state.
         if !diff.connected.is_empty() {
             crate::apply_active_profile(&app, &diff.connected);
+            poll_batteries(&app);
         }
 
         for pid in diff.connected {

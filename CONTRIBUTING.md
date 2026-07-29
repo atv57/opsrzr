@@ -33,16 +33,16 @@ To add a device:
    (Razer). On Windows, Device Manager → device → Details → Hardware IDs
    shows `VID_1532&PID_xxxx`.
 2. Look up the device's capabilities in the OpenRazer daemon sources —
-   [`daemon/openrazer_daemon/hardware/mouse.py`](https://github.com/openrazer/openrazer/blob/master/daemon/openrazer_daemon/hardware/mouse.py)
-   and
-   [`keyboards.py`](https://github.com/openrazer/openrazer/blob/master/daemon/openrazer_daemon/hardware/keyboards.py).
-   Each device class lists `USB_PID`, supported `METHODS`, `MATRIX_DIMS`,
-   and `DPI_MAX`.
-3. Find the device's transaction ID and response wait time in the OpenRazer
-   driver switch tables (`driver/razermouse_driver.c`,
-   `driver/razerkbd_driver.c`). Common groupings: `0xFF` for older devices,
-   `0x3F` for the Lancehead/Basilisk/DeathAdder V2 era, `0x1F` for most
-   modern wireless devices.
+   [`mouse.py`](https://github.com/openrazer/openrazer/blob/master/daemon/openrazer_daemon/hardware/mouse.py),
+   [`keyboards.py`](https://github.com/openrazer/openrazer/blob/master/daemon/openrazer_daemon/hardware/keyboards.py),
+   or
+   [`accessory.py`](https://github.com/openrazer/openrazer/blob/master/daemon/openrazer_daemon/hardware/accessory.py).
+   Each device class lists `USB_PID`, supported `METHODS`, and matrix/range data.
+3. Find the device's transaction ID and response wait time in the matching
+   OpenRazer driver switch tables (`driver/razermouse_driver.c`,
+   `driver/razerkbd_driver.c`, or `driver/razeraccessory_driver.c`). Common
+   groupings include `0xFF`, `0x3F`, and `0x1F`; use the device-specific path
+   rather than guessing from its age.
 4. Create `devices/<device-name>.toml` following the schema and existing
    files as examples.
 5. Test on real hardware if you own the device, and say so in your PR. If

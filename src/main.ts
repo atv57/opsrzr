@@ -7,11 +7,12 @@ import { devicePresentation, summarySections } from "./device-presentation";
 // Types (mirror the Rust DTOs; all camelCase per the app-side serde renames).
 // ---------------------------------------------------------------------------
 
-type DeviceType = "mouse" | "keyboard";
+type DeviceType = "mouse" | "keyboard" | "accessory";
 type Effect = "static" | "breathing" | "spectrum" | "wave" | "reactive" | "none";
 
 interface Capabilities {
   lighting: boolean;
+  lightingEffects: Effect[];
   dpi: boolean;
   pollingRate: boolean;
   battery: boolean;
@@ -27,6 +28,7 @@ interface DeviceInfo {
   name: string;
   usbPid: number;
   deviceType: DeviceType;
+  wireless: boolean;
   capabilities: Capabilities;
   connected: boolean;
   dpiMin: number | null;
@@ -70,6 +72,12 @@ const EFFECTS: { value: Effect; label: string; hint: string }[] = [
   { value: "reactive", label: "Reactive", hint: "Lights up briefly on each key press or click." },
   { value: "none", label: "Off", hint: "Turns lighting off." },
 ];
+
+const DEVICE_TYPE_LABELS: Record<DeviceType, string> = {
+  mouse: "Mouse",
+  keyboard: "Keyboard",
+  accessory: "Accessory",
+};
 
 const COLOR_EFFECTS: Effect[] = ["static", "breathing", "reactive"];
 const POLLING_RATES = [125, 500, 1000];
@@ -325,12 +333,13 @@ function pushStages(pid: number) {
 function renderDeviceList() {
   const list = el<HTMLUListElement>("#device-list");
   list.innerHTML = "";
-  if (devices.length === 0) {
-    const li = makeEl("li", "rail-empty", "No supported devices detected.");
+  if (!devices.some((dev) => dev.connected)) {
+    const li = makeEl("li", "rail-empty", "No supported devices connected.");
     list.appendChild(li);
     return;
   }
   for (const dev of devices) {
+    if (!dev.connected) continue;
     const li = makeEl("li");
     li.className = `device-item ${dev.connected ? "connected" : "disconnected"}${
       dev.usbPid === selectedPid ? " selected" : ""
@@ -360,12 +369,13 @@ function renderDeviceList() {
 }
 
 function railSubLine(dev: DeviceInfo): string {
-  if (!dev.connected) return `${dev.deviceType} · disconnected`;
+  const type = DEVICE_TYPE_LABELS[dev.deviceType];
+  if (!dev.connected) return `${type} · disconnected`;
   const view = devicePresentation(dev);
   if (view.showBattery && dev.battery) {
-    return `${dev.deviceType} · ${dev.battery.levelPercent}%${dev.battery.charging ? ", charging" : ""}`;
+    return `${type} · ${dev.battery.levelPercent}%${dev.battery.charging ? ", charging" : ""}`;
   }
-  return `${dev.deviceType} · connected`;
+  return `${type} · connected`;
 }
 
 // ---------------------------------------------------------------------------
@@ -474,11 +484,7 @@ function renderReadingState(): HTMLElement {
 // Sets expectations up front: most controls write to the device live, so the
 // user isn't left wondering whether a change without an explicit Apply landed.
 function renderCanvasHint(): HTMLElement {
-  return makeEl(
-    "p",
-    "canvas-hint",
-    "Lighting, sensitivity, polling, and DPI stages apply to the device as you change them.",
-  );
+  return makeEl("p", "canvas-hint", "Changes apply to the device as you make them.");
 }
 
 function renderEmptyState(): HTMLElement {
@@ -498,7 +504,7 @@ function renderDeviceHeader(dev: DeviceInfo): HTMLElement {
   // One separator per metadata line: type · connection, then the USB id as a
   // de-emphasised tag (not a third dotted clause).
   sub.append(
-    makeEl("span", undefined, `${dev.deviceType === "mouse" ? "Mouse" : "Keyboard"}`),
+    makeEl("span", undefined, DEVICE_TYPE_LABELS[dev.deviceType]),
     makeEl("span", "sep", "·"),
     makeEl("span", undefined, view.connectionLabel),
     makeEl("span", "detail-pid", pidHex(dev.usbPid)),
@@ -538,6 +544,10 @@ function nextId(prefix: string): string {
 
 function renderLightingSection(dev: DeviceInfo): HTMLElement {
   const w = getWorking(dev.usbPid);
+  const supportedEffects = dev.capabilities.lightingEffects;
+  if (!supportedEffects.includes(w.lighting.effect)) {
+    w.lighting.effect = supportedEffects[0] ?? "none";
+  }
   const s = section("Lighting");
 
   // Effect chips (toggle group with accessible pressed state).
@@ -545,6 +555,7 @@ function renderLightingSection(dev: DeviceInfo): HTMLElement {
   chips.setAttribute("role", "group");
   chips.setAttribute("aria-label", "Lighting effect");
   for (const eff of EFFECTS) {
+    if (!supportedEffects.includes(eff.value)) continue;
     const active = w.lighting.effect === eff.value;
     const chip = makeEl("button", `chip${active ? " active" : ""}`, eff.label);
     chip.type = "button";
@@ -1033,9 +1044,9 @@ function confirmDialog(opts: {
 
 async function refreshDevices() {
   devices = (await cmd<DeviceInfo[]>("list_devices")) ?? [];
-  if (selectedPid == null) {
-    const firstConnected = devices.find((d) => d.connected);
-    if (firstConnected) selectedPid = firstConnected.usbPid;
+  const selected = devices.find((d) => d.usbPid === selectedPid);
+  if (!selected?.connected) {
+    selectedPid = devices.find((d) => d.connected)?.usbPid ?? null;
   }
   markReadingIfNeeded(selectedPid);
   renderDeviceList();

@@ -21,20 +21,8 @@ use razer_hid::commands::{NOSTORE, VARSTORE};
 use razer_hid::DeviceDef;
 use serde::{Deserialize, Serialize};
 
-/// A lighting effect the UI can select. The extended-matrix (class 0x0F) path
-/// is used for all of these; `Off` maps to the "no effect" command.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
-#[serde(rename_all = "lowercase")]
-pub enum Effect {
-    Static,
-    Breathing,
-    Spectrum,
-    Wave,
-    Reactive,
-    /// Effect off. Wire value is `"none"` to match the UI's selector option.
-    #[serde(rename = "none")]
-    Off,
-}
+/// Lighting effect wire type shared with per-device capability definitions.
+pub use razer_hid::LightingEffect as Effect;
 
 /// Default wave direction (`0x00..=0x02`); left-to-right.
 pub const WAVE_DEFAULT_DIRECTION: u8 = 0x01;
