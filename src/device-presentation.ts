@@ -9,6 +9,7 @@
 export interface PresentableDevice {
   deviceType: "mouse" | "keyboard";
   connected: boolean;
+  wireless: boolean;
   battery: { levelPercent: number; charging: boolean } | null;
   capabilities: { dpi: boolean; battery: boolean };
 }
@@ -30,8 +31,7 @@ export function devicePresentation(device: PresentableDevice): DevicePresentatio
     showBattery,
     showMousePerformance: device.deviceType === "mouse" && device.capabilities.dpi,
     showKeyboardContext: device.deviceType === "keyboard",
-    // Battery capability implies a wireless device; wired devices report none.
-    connectionLabel: showBattery ? "Wireless device" : "USB wired",
+    connectionLabel: device.wireless ? "Wireless device" : "USB wired",
   };
 }
 

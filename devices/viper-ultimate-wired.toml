@@ -1,0 +1,29 @@
+# Razer Viper Ultimate (wired mode, RZ01-03050 / RC30-030501)
+# source: OpenRazer daemon hardware/mouse.py class `RazerViperUltimateWired`:
+#   USB_PID = 0x007A, DPI_MAX = 20000, MATRIX_DIMS = [1, 1], plus DPI stages,
+#   polling, logo lighting, battery, and charging methods.
+# source: OpenRazer razermouse_driver.c transaction-id switches use 0xFF for
+#   Viper Ultimate DPI, polling, battery, charging, and device-info commands.
+# source: OpenRazer razermouse_driver.c `razer_get_report` and
+#   razermouse_driver.h `RAZER_VIPER_MOUSE_RECEIVER_WAIT_US` use 59900 us for
+#   both Viper Ultimate USB PIDs.
+
+name = "Razer Viper Ultimate (Wired)"
+usb_pid = "0x007A"
+device_type = "mouse"
+wireless = false
+transaction_id = "0xFF"
+wait_us = 59900
+dpi_min = 100
+dpi_max = 20000
+matrix_dims = [1, 1]
+
+[capabilities]
+lighting = true
+dpi = true
+polling_rate = true
+battery = true
+
+[[led_regions]]
+name = "logo"
+id = 0x04

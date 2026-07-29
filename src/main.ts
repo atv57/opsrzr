@@ -27,6 +27,7 @@ interface DeviceInfo {
   name: string;
   usbPid: number;
   deviceType: DeviceType;
+  wireless: boolean;
   capabilities: Capabilities;
   connected: boolean;
   dpiMin: number | null;
@@ -325,12 +326,13 @@ function pushStages(pid: number) {
 function renderDeviceList() {
   const list = el<HTMLUListElement>("#device-list");
   list.innerHTML = "";
-  if (devices.length === 0) {
-    const li = makeEl("li", "rail-empty", "No supported devices detected.");
+  if (!devices.some((dev) => dev.connected)) {
+    const li = makeEl("li", "rail-empty", "No supported devices connected.");
     list.appendChild(li);
     return;
   }
   for (const dev of devices) {
+    if (!dev.connected) continue;
     const li = makeEl("li");
     li.className = `device-item ${dev.connected ? "connected" : "disconnected"}${
       dev.usbPid === selectedPid ? " selected" : ""
@@ -1033,9 +1035,9 @@ function confirmDialog(opts: {
 
 async function refreshDevices() {
   devices = (await cmd<DeviceInfo[]>("list_devices")) ?? [];
-  if (selectedPid == null) {
-    const firstConnected = devices.find((d) => d.connected);
-    if (firstConnected) selectedPid = firstConnected.usbPid;
+  const selected = devices.find((d) => d.usbPid === selectedPid);
+  if (!selected?.connected) {
+    selectedPid = devices.find((d) => d.connected)?.usbPid ?? null;
   }
   markReadingIfNeeded(selectedPid);
   renderDeviceList();

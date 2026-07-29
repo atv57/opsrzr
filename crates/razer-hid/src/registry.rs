@@ -106,6 +106,9 @@ pub struct DeviceDef {
     pub usb_pid: u16,
     /// Mouse or keyboard.
     pub device_type: DeviceType,
+    /// Whether this PID represents a wireless receiver transport.
+    #[serde(default)]
+    pub wireless: bool,
     /// Per-device transaction id byte, written as a hex string.
     #[serde(
         deserialize_with = "hex_num::parse_u8",
@@ -261,6 +264,7 @@ usb_pid = "0x00AA"
 device_type = "keyboard"
 "#;
         let def = Registry::parse_def(src).expect("parse");
+        assert!(!def.wireless);
         assert_eq!(def.transaction_id, DEFAULT_TRANSACTION_ID);
         assert_eq!(def.wait_us, DEFAULT_WAIT_US);
         assert_eq!(def.capabilities, Capabilities::default());
