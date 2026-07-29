@@ -3,7 +3,9 @@
 //! Kept separate from `DeviceManager` so the mapping logic is unit-testable
 //! without any hardware or hidapi state.
 
-use razer_hid::{Capabilities, DeviceDef, DeviceType};
+use razer_hid::{
+    Capabilities, DeviceDef, DeviceType, LightingEffect, ALL_LIGHTING_EFFECTS,
+};
 use serde::Serialize;
 
 /// A battery reading, as reported to the frontend.
@@ -20,10 +22,11 @@ pub struct BatteryDto {
 /// files, so it deliberately has no `rename_all` — adding one there would
 /// break TOML parsing. This app-side DTO carries the camelCase wire contract
 /// instead (notably `pollingRate`, the gap flagged in the Phase 4 review).
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
 #[serde(rename_all = "camelCase")]
 pub struct CapabilitiesDto {
     pub lighting: bool,
+    pub lighting_effects: Vec<LightingEffect>,
     pub dpi: bool,
     pub polling_rate: bool,
     pub battery: bool,
@@ -32,8 +35,16 @@ pub struct CapabilitiesDto {
 
 /// Map a registry [`Capabilities`] into its camelCase frontend DTO. Pure.
 pub fn capabilities_dto(caps: &Capabilities) -> CapabilitiesDto {
+    let lighting_effects = if caps.lighting {
+        caps.lighting_effects
+            .clone()
+            .unwrap_or_else(|| ALL_LIGHTING_EFFECTS.to_vec())
+    } else {
+        Vec::new()
+    };
     CapabilitiesDto {
         lighting: caps.lighting,
+        lighting_effects,
         dpi: caps.dpi,
         polling_rate: caps.polling_rate,
         battery: caps.battery,
@@ -134,6 +145,21 @@ mod tests {
         .expect("parse")
     }
 
+    fn accessory_def() -> DeviceDef {
+        Registry::parse_def(
+            r#"
+            name = "Test Accessory"
+            usb_pid = "0x007E"
+            device_type = "accessory"
+
+            [capabilities]
+            lighting = true
+            lighting_effects = ["static", "spectrum", "none"]
+            "#,
+        )
+        .expect("parse")
+    }
+
     #[test]
     fn maps_name_pid_type_and_capabilities() {
         let def = wired_mouse_def();
@@ -142,8 +168,25 @@ mod tests {
         assert_eq!(dto.usb_pid, 0x0084);
         assert_eq!(dto.device_type, DeviceType::Mouse);
         assert_eq!(dto.capabilities, capabilities_dto(&def.capabilities));
+        assert_eq!(
+            dto.capabilities.lighting_effects.as_slice(),
+            ALL_LIGHTING_EFFECTS.as_slice()
+        );
         assert!(dto.connected);
         assert!(!dto.wireless);
+    }
+
+    #[test]
+    fn accessory_maps_type_and_restricted_effects() {
+        let def = accessory_def();
+        let dto = device_info_dto(&def, true, None);
+        assert_eq!(dto.device_type, DeviceType::Accessory);
+        let value = serde_json::to_value(&dto).expect("serialize DeviceInfoDto");
+        assert_eq!(value["deviceType"], serde_json::json!("accessory"));
+        assert_eq!(
+            value["capabilities"]["lightingEffects"],
+            serde_json::json!(["static", "spectrum", "none"])
+        );
     }
 
     #[test]

@@ -70,6 +70,7 @@ code change (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 | Razer Basilisk V3 | `0x0099` | Mouse | ✓ | 100–26000 | ✓ | — |
 | Razer Viper Ultimate (wired) | `0x007A` | Mouse | ✓ | 100–20000 | ✓ | ✓ |
 | Razer Viper Ultimate (wireless) | `0x007B` | Mouse | ✓ | 100–20000 | ✓ | ✓ |
+| Razer Mouse Dock Chroma | `0x007E` | Accessory | ✓ | — | — | — |
 | Razer BlackWidow V3 | `0x024E` | Keyboard | ✓ | — | ✓ | — |
 
 Don't see your device? [Adding it](CONTRIBUTING.md#adding-support-for-a-new-device)

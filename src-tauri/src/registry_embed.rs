@@ -19,6 +19,7 @@ pub fn embedded_registry() -> Registry {
         include_str!("../../devices/blackwidow-v3.toml"),
         include_str!("../../devices/deathadder-v2-mini.toml"),
         include_str!("../../devices/deathadder-v2.toml"),
+        include_str!("../../devices/mouse-dock-chroma.toml"),
         include_str!("../../devices/viper-ultimate-wired.toml"),
         include_str!("../../devices/viper-ultimate-wireless.toml"),
     ];
@@ -42,7 +43,7 @@ mod tests {
     #[test]
     fn embedded_registry_parses_all_sources() {
         let reg = embedded_registry();
-        assert_eq!(reg.devices().len(), 6, "one of the devices/*.toml sources failed to parse");
+        assert_eq!(reg.devices().len(), 7, "one of the devices/*.toml sources failed to parse");
     }
 
     #[test]
@@ -68,6 +69,19 @@ mod tests {
         assert!(wireless.wireless);
         assert!(wired.capabilities.battery);
         assert!(wireless.capabilities.battery);
+    }
+
+    #[test]
+    fn embedded_registry_includes_mouse_dock_chroma() {
+        let reg = embedded_registry();
+        let dock = reg
+            .find_by_pid(0x007E)
+            .expect("Mouse Dock Chroma must be embedded");
+        assert_eq!(dock.device_type, razer_hid::DeviceType::Accessory);
+        assert_eq!(dock.transaction_id, 0x3F);
+        assert_eq!(dock.wait_us, 31_000);
+        assert!(dock.capabilities.lighting);
+        assert_eq!(dock.led_regions.first().map(|region| region.id), Some(0x00));
     }
 
     #[test]

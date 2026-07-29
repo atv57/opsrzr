@@ -1,0 +1,24 @@
+# Razer Mouse Dock Chroma
+# source: OpenRazer daemon hardware/accessory.py class `RazerMouseDock`:
+#   USB_PID = 0x007E, device type accessory, MATRIX_DIMS = [1, 1], plus
+#   static, spectrum, off, breathing, brightness, and custom-frame methods.
+# source: OpenRazer razeraccessory_driver.c uses transaction id 0x3F for the
+#   dock's extended-matrix lighting and brightness commands with ZERO_LED.
+# source: OpenRazer razeraccessory_driver.c `razer_get_report` uses
+#   RAZER_NEW_DEVICE_WAIT_US (31000 us) for the Mouse Dock.
+
+name = "Razer Mouse Dock Chroma"
+usb_pid = "0x007E"
+device_type = "accessory"
+wireless = false
+transaction_id = "0x3F"
+wait_us = 31000
+matrix_dims = [1, 1]
+
+[capabilities]
+lighting = true
+lighting_effects = ["static", "breathing", "spectrum", "none"]
+
+[[led_regions]]
+name = "underglow"
+id = 0x00

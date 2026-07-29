@@ -7,7 +7,7 @@
 // keyboard-remapping surface because the backend DTO exposes neither.
 
 export interface PresentableDevice {
-  deviceType: "mouse" | "keyboard";
+  deviceType: "mouse" | "keyboard" | "accessory";
   connected: boolean;
   wireless: boolean;
   battery: { levelPercent: number; charging: boolean } | null;

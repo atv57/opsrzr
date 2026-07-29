@@ -50,6 +50,19 @@ describe("device presentation", () => {
     });
   });
 
+  it("keeps mouse and keyboard controls off an accessory", () => {
+    const dock = {
+      ...wiredKeyboard,
+      deviceType: "accessory" as const,
+    };
+    expect(devicePresentation(dock)).toMatchObject({
+      showBattery: false,
+      showMousePerformance: false,
+      showKeyboardContext: false,
+      connectionLabel: "USB wired",
+    });
+  });
+
   it("does not add a battery section when a device lacks the battery capability", () => {
     expect(summarySections(wiredKeyboard)).toEqual(["connection", "onboard"]);
   });

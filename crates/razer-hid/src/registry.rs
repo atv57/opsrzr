@@ -26,13 +26,41 @@ pub const DEFAULT_WAIT_US: u32 = 600;
 pub enum DeviceType {
     Mouse,
     Keyboard,
+    Accessory,
 }
+
+/// Lighting effects a device definition may expose.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum LightingEffect {
+    Static,
+    Breathing,
+    Spectrum,
+    Wave,
+    Reactive,
+    /// Effect off. Wire value matches the frontend selector.
+    #[serde(rename = "none")]
+    Off,
+}
+
+pub const ALL_LIGHTING_EFFECTS: [LightingEffect; 6] = [
+    LightingEffect::Static,
+    LightingEffect::Breathing,
+    LightingEffect::Spectrum,
+    LightingEffect::Wave,
+    LightingEffect::Reactive,
+    LightingEffect::Off,
+];
 
 /// Feature flags advertised by a device.
 #[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Capabilities {
     #[serde(default)]
     pub lighting: bool,
+    /// Optional subset of effects supported by this device. `None` preserves
+    /// the full effect set for existing definitions.
+    #[serde(default)]
+    pub lighting_effects: Option<Vec<LightingEffect>>,
     #[serde(default)]
     pub dpi: bool,
     #[serde(default)]
@@ -104,7 +132,7 @@ pub struct DeviceDef {
     /// USB product id (Razer VID is always 0x1532). Written as a hex string.
     #[serde(deserialize_with = "hex_num::parse_u16")]
     pub usb_pid: u16,
-    /// Mouse or keyboard.
+    /// Mouse, keyboard, or accessory.
     pub device_type: DeviceType,
     /// Whether this PID represents a wireless receiver transport.
     #[serde(default)]
@@ -270,6 +298,30 @@ device_type = "keyboard"
         assert_eq!(def.capabilities, Capabilities::default());
         assert!(def.led_regions.is_empty());
         assert_eq!(def.matrix_dims, None);
+    }
+
+    #[test]
+    fn parses_accessory_with_restricted_lighting_effects() {
+        let src = r#"
+name = "Razer Mouse Dock Chroma"
+usb_pid = "0x007E"
+device_type = "accessory"
+
+[capabilities]
+lighting = true
+lighting_effects = ["static", "breathing", "spectrum", "none"]
+"#;
+        let def = Registry::parse_def(src).expect("parse");
+        assert_eq!(def.device_type, DeviceType::Accessory);
+        assert_eq!(
+            def.capabilities.lighting_effects,
+            Some(vec![
+                LightingEffect::Static,
+                LightingEffect::Breathing,
+                LightingEffect::Spectrum,
+                LightingEffect::Off,
+            ])
+        );
     }
 
     #[test]

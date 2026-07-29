@@ -20,6 +20,9 @@ pub mod registry;
 pub mod report;
 pub mod transport;
 
-pub use registry::{Capabilities, DeviceDef, DeviceType, LedRegion, Registry, RegistryError};
+pub use registry::{
+    Capabilities, DeviceDef, DeviceType, LedRegion, LightingEffect, Registry, RegistryError,
+    ALL_LIGHTING_EFFECTS,
+};
 pub use report::{status, RazerReport, MAX_ARGS, REPORT_SIZE};
 pub use transport::{Device, TransportError, RAZER_VID};
