@@ -1,0 +1,46 @@
+# Razer DeathAdder V2 X HyperSpeed (wireless mouse)
+# source: OpenRazer daemon hardware/mouse.py class `RazerDeathAdderV2XHyperSpeed`
+#   USB_VID = 0x1532, USB_PID = 0x009C, DPI_MAX = 14000. METHODS confirm DPI
+#   (get_dpi_xy/set_dpi_xy + get_dpi_stages/set_dpi_stages), polling rate
+#   (get_poll_rate/set_poll_rate) and battery/power (get_battery, is_charging,
+#   get_idle_time/set_idle_time, get_low_battery_threshold/
+#   set_low_battery_threshold). No set_logo_*/set_scroll_* LED methods and no
+#   MATRIX_DIMS -> device has no addressable lighting.
+# source: transaction_id 0x1F — OpenRazer driver/razermouse_driver.c switch
+#   tables: razer_attr_read_firmware_version / read_device_serial /
+#   read_poll_rate / write_dpi all set `request.transaction_id.id = 0x1f` for
+#   `case USB_DEVICE_ID_RAZER_DEATHADDER_V2_X_HYPERSPEED`.
+# source: wait 31000 µs — OpenRazer driver/razermouse_driver.c routes
+#   `case USB_DEVICE_ID_RAZER_DEATHADDER_V2_X_HYPERSPEED` through
+#   `razer_get_usb_response(..., RAZER_NEW_MOUSE_RECEIVER_WAIT_US)`, and
+#   razermouse_driver.h defines `RAZER_NEW_MOUSE_RECEIVER_WAIT_US 31000`. The
+#   2.4 GHz receiver round-trip needs this longer settle time; the 600 µs
+#   wired default makes the device echo status BUSY (0x01) on every read.
+# source: dpi_min 100 — protocol-level clamp floor, razerchromacommon.c
+#   `razer_chroma_misc_set_dpi_xy()` (`clamp(dpi_x/y, 100, 45000)`), not a
+#   device-specific value (daemon mouse.py only publishes DPI_MAX per device).
+# Connectivity note: the Razer HyperSpeed 2.4 GHz dongle enumerates the paired
+#   mouse under this same USB_PID (0x009C), so the VID+PID enumeration in
+#   transport.rs matches it over the dongle exactly as OpenRazer does on Linux.
+# Tested on real hardware (connected via 2.4 GHz dongle on the maintainer's
+#   machine).
+
+name = "Razer DeathAdder V2 X HyperSpeed"
+usb_pid = "0x009C"
+device_type = "mouse"
+transaction_id = "0x1f"
+wait_us = 31000
+dpi_min = 100
+dpi_max = 14000
+
+[capabilities]
+lighting = false
+dpi = true
+polling_rate = true
+battery = true
+# source: non-rechargeable — the V2 X HyperSpeed runs on a single replaceable
+#   AA cell (no charge circuit). get_charging_status (class 0x07, id 0x84)
+#   NACKs with status 0x05 consistently on real hardware while get_battery_level
+#   succeeds, so opsrzr skips the charging read for this device and reports it
+#   as not charging. Ordinary rechargeable mice omit this flag (defaults true).
+rechargeable = false

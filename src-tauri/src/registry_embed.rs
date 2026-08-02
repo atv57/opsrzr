@@ -19,6 +19,7 @@ pub fn embedded_registry() -> Registry {
         include_str!("../../devices/blackwidow-v3.toml"),
         include_str!("../../devices/deathadder-elite.toml"),
         include_str!("../../devices/deathadder-v2-mini.toml"),
+        include_str!("../../devices/deathadder-v2-x-hyperspeed.toml"),
         include_str!("../../devices/deathadder-v2.toml"),
     ];
 
@@ -41,7 +42,7 @@ mod tests {
     #[test]
     fn embedded_registry_parses_all_sources() {
         let reg = embedded_registry();
-        assert_eq!(reg.devices().len(), 5, "one of the devices/*.toml sources failed to parse");
+        assert_eq!(reg.devices().len(), 6, "one of the devices/*.toml sources failed to parse");
     }
 
     #[test]
@@ -56,6 +57,21 @@ mod tests {
         assert!(def.capabilities.dpi);
         assert!(!def.capabilities.battery, "wired device must not advertise battery");
         assert_eq!(def.dpi_max, Some(16000));
+    }
+
+    #[test]
+    fn embedded_registry_includes_deathadder_v2_x_hyperspeed() {
+        let reg = embedded_registry();
+        let def = reg
+            .find_by_pid(0x009C)
+            .expect("DeathAdder V2 X HyperSpeed (maintainer's 2.4GHz device) must be embedded");
+        assert_eq!(def.name, "Razer DeathAdder V2 X HyperSpeed");
+        assert_eq!(def.transaction_id, 0x1F);
+        assert!(def.capabilities.battery, "wireless device must advertise battery");
+        assert!(!def.capabilities.rechargeable, "single-AA device is not rechargeable");
+        assert!(def.capabilities.dpi);
+        assert!(!def.capabilities.lighting, "device has no addressable lighting");
+        assert!(def.led_regions.is_empty());
     }
 
     #[test]
