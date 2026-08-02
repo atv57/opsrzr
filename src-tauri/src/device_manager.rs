@@ -203,10 +203,12 @@ impl DeviceManager {
     }
 
     /// Live battery read for `pid`. Returns `Ok(None)` if the device is
-    /// unknown, not battery-capable, or not currently open. A transient read
-    /// failure (the DA V2 Mini is known to occasionally NACK with status
-    /// 0xfc/0x05) is surfaced as `Err` for the caller to log/skip — this
-    /// method itself never panics.
+    /// unknown, not battery-capable, or not currently open. A failure reading
+    /// the battery *level* (the DA V2 Mini is known to occasionally NACK with
+    /// status 0xfc/0x05) is surfaced as `Err` for the caller to log/skip.
+    /// Charging status is queried only for `rechargeable` devices; a
+    /// non-rechargeable one (single-AA, no charge circuit) skips that read and
+    /// reports "not charging". This method never panics.
     ///
     /// The blocking read happens while holding only that pid's own device
     /// mutex — never the `open` map lock, so other pids (and
@@ -218,6 +220,7 @@ impl DeviceManager {
         if !def.capabilities.battery {
             return Ok(None);
         }
+        let rechargeable = def.capabilities.rechargeable;
         let device_arc = self.lock_open().get(&pid).cloned();
         let Some(device_arc) = device_arc else {
             return Ok(None);
@@ -228,8 +231,17 @@ impl DeviceManager {
                 Ok(guard) => guard,
                 Err(poisoned) => poisoned.into_inner(),
             };
+            // Level is required; a failure here fails the whole read. Charging
+            // status is only queried for rechargeable devices — a
+            // non-rechargeable (single-AA) mouse can't charge and NACKs the
+            // query, so we skip it and report "not charging". Rechargeable
+            // devices keep the original strict behaviour.
             let level_percent = device.get_battery_level().map_err(|e| e.to_string())?;
-            let charging = device.get_charging_status().map_err(|e| e.to_string())?;
+            let charging = if rechargeable {
+                device.get_charging_status().map_err(|e| e.to_string())?
+            } else {
+                false
+            };
             (level_percent, charging)
         };
 
