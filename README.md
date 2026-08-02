@@ -65,6 +65,7 @@ code change (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 | Device | USB PID | Type | Lighting | DPI range | Polling | Battery |
 | --- | --- | --- | :---: | --- | :---: | :---: |
+| Razer DeathAdder Elite | `0x005C` | Mouse | ✓ | 100–16000 | ✓ | — |
 | Razer DeathAdder V2 | `0x0084` | Mouse | ✓ | 100–20000 | ✓ | — |
 | Razer DeathAdder V2 Mini | `0x008C` | Mouse | ✓ | 100–8500 | ✓ | — |
 | Razer Basilisk V3 | `0x0099` | Mouse | ✓ | 100–26000 | ✓ | — |

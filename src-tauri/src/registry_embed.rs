@@ -17,6 +17,7 @@ pub fn embedded_registry() -> Registry {
     const SOURCES: &[&str] = &[
         include_str!("../../devices/basilisk-v3.toml"),
         include_str!("../../devices/blackwidow-v3.toml"),
+        include_str!("../../devices/deathadder-elite.toml"),
         include_str!("../../devices/deathadder-v2-mini.toml"),
         include_str!("../../devices/deathadder-v2.toml"),
     ];
@@ -40,7 +41,21 @@ mod tests {
     #[test]
     fn embedded_registry_parses_all_sources() {
         let reg = embedded_registry();
-        assert_eq!(reg.devices().len(), 4, "one of the devices/*.toml sources failed to parse");
+        assert_eq!(reg.devices().len(), 5, "one of the devices/*.toml sources failed to parse");
+    }
+
+    #[test]
+    fn embedded_registry_includes_deathadder_elite() {
+        let reg = embedded_registry();
+        let def = reg
+            .find_by_pid(0x005C)
+            .expect("DeathAdder Elite (maintainer's wired device) must be embedded");
+        assert_eq!(def.name, "Razer DeathAdder Elite");
+        assert_eq!(def.transaction_id, 0x3F);
+        assert!(def.capabilities.lighting);
+        assert!(def.capabilities.dpi);
+        assert!(!def.capabilities.battery, "wired device must not advertise battery");
+        assert_eq!(def.dpi_max, Some(16000));
     }
 
     #[test]
