@@ -39,6 +39,15 @@ pub struct Capabilities {
     pub polling_rate: bool,
     #[serde(default)]
     pub battery: bool,
+    /// Whether the device can charge and supports the charging-status query.
+    /// Only used when `battery = true`. Defaults to `true` (ordinary
+    /// rechargeable mice); set `false` for a non-rechargeable (single-AA)
+    /// mouse, whose firmware NACKs the charging query — opsrzr then skips it
+    /// and reports "not charging".
+    // source: DeathAdder V2 X HyperSpeed (single AA cell) NACKs the charging
+    // query (status 0x05) on real hardware while the battery-level read works.
+    #[serde(default = "default_true")]
+    pub rechargeable: bool,
     /// Whether the device persists LED/DPI writes to onboard flash when the
     /// command carries the VARSTORE flag (arg0=0x01). Defaults to `false`:
     /// there is NO Synapse-style onboard profile-slot protocol, and per-device
@@ -51,6 +60,11 @@ pub struct Capabilities {
     // commands; no full onboard-slot command set exists.
     #[serde(default)]
     pub onboard: bool,
+}
+
+// Serde default for `Capabilities::rechargeable` (true).
+fn default_true() -> bool {
+    true
 }
 
 /// One named LED region (e.g. logo, scroll wheel, backlight).
@@ -266,6 +280,34 @@ device_type = "keyboard"
         assert_eq!(def.capabilities, Capabilities::default());
         assert!(def.led_regions.is_empty());
         assert_eq!(def.matrix_dims, None);
+    }
+
+    #[test]
+    fn rechargeable_defaults_true_and_can_be_disabled() {
+        // Omitted -> true, so ordinary rechargeable mice keep charging reads.
+        let with_battery = r#"
+name = "Rechargeable"
+usb_pid = "0x00AB"
+device_type = "mouse"
+
+[capabilities]
+battery = true
+"#;
+        let def = Registry::parse_def(with_battery).expect("parse");
+        assert!(def.capabilities.rechargeable, "must default true when omitted");
+
+        // Explicit false, for non-rechargeable (single-AA) devices.
+        let non_rechargeable = r#"
+name = "AA-powered"
+usb_pid = "0x00AC"
+device_type = "mouse"
+
+[capabilities]
+battery = true
+rechargeable = false
+"#;
+        let def = Registry::parse_def(non_rechargeable).expect("parse");
+        assert!(!def.capabilities.rechargeable);
     }
 
     #[test]
