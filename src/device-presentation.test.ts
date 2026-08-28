@@ -29,7 +29,7 @@ describe("device presentation", () => {
     expect(devicePresentation(wirelessMouse)).toMatchObject({
       showBattery: true,
       showMousePerformance: true,
-      connectionLabel: "Wireless device",
+      connectionLabel: "Battery powered",
     });
     expect(summarySections(wirelessMouse)).toContain("battery");
   });

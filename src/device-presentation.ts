@@ -30,8 +30,12 @@ export function devicePresentation(device: PresentableDevice): DevicePresentatio
     showBattery,
     showMousePerformance: device.deviceType === "mouse" && device.capabilities.dpi,
     showKeyboardContext: device.deviceType === "keyboard",
-    // Battery capability implies a wireless device; wired devices report none.
-    connectionLabel: showBattery ? "Wireless device" : "USB wired",
+    // Battery capability means the device has a battery to report, not that it
+    // is currently on a wireless link. A dual-transport device registers one
+    // PID per transport and reports battery on both, so inferring "wireless"
+    // from this flag mislabels the cabled PID. Name the power source, which
+    // holds either way, instead of guessing the transport.
+    connectionLabel: showBattery ? "Battery powered" : "USB wired",
   };
 }
 
