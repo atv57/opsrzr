@@ -14,6 +14,8 @@
 //! - `brightness <pid> <0-255> [led_id]`        — set LED brightness (extended-matrix path).
 //! - `dpi <pid> <x> <y>`                        — set direct X/Y DPI.
 //! - `getdpi <pid>`                             — read direct X/Y DPI.
+//! - `getstages <pid>`                          — read the DPI stage table.
+//! - `setstages <pid> <active> <dpi>...`        — write the DPI stage table.
 //! - `polling <pid> <hz>`                       — set the classic polling rate.
 //! - `getpolling <pid>`                         — read the classic polling rate.
 //!
@@ -28,6 +30,7 @@ use std::path::PathBuf;
 use std::process::ExitCode;
 
 use hidapi::HidApi;
+use razer_hid::commands::dpi::{DpiStage, MAX_STAGES};
 use razer_hid::commands::lighting::led_id;
 use razer_hid::commands::{NOSTORE, VARSTORE};
 use razer_hid::{Device, DeviceDef, Registry, TransportError, RAZER_VID};
@@ -186,6 +189,50 @@ fn cmd_getdpi(api: &HidApi, registry: &Registry, pid: u16) {
     }
 }
 
+fn cmd_getstages(api: &HidApi, registry: &Registry, pid: u16) {
+    let Some(device) = open_device(api, registry, pid) else {
+        return;
+    };
+    match device.get_dpi_stages(VARSTORE) {
+        Ok((active, stages)) => {
+            // Both numbers here are 1-based, so they line up: `active` selects
+            // the stage printed with the same number. Note this is the read
+            // direction only — a set-stages request carries 0-based per-stage
+            // index bytes (see `commands::dpi::args_set_stages`), and the
+            // device renumbers them from 1 when reporting the table back.
+            println!("active stage: {active} (1-based)");
+            for stage in &stages {
+                println!("  stage {}: {}x{}", stage.index, stage.dpi_x, stage.dpi_y);
+            }
+            println!("count: {}", stages.len());
+        }
+        Err(e) => println!("failed to read dpi stages: {e}"),
+    }
+}
+
+/// Write the DPI stage table. `active` is the device's **1-based**
+/// active-stage value, passed through to the wire as-is; each stage's own
+/// index byte is 0-based. See `commands::dpi::args_set_stages` for why the
+/// two differ.
+fn cmd_setstages(api: &HidApi, registry: &Registry, pid: u16, active: u8, dpis: &[u16]) {
+    let Some(device) = open_device(api, registry, pid) else {
+        return;
+    };
+    let stages: Vec<DpiStage> = dpis
+        .iter()
+        .enumerate()
+        .map(|(i, &dpi)| DpiStage {
+            index: i as u8,
+            dpi_x: dpi,
+            dpi_y: dpi,
+        })
+        .collect();
+    match device.set_dpi_stages(VARSTORE, active, &stages) {
+        Ok(()) => println!("set {} stage(s), active {active}: {dpis:?}", stages.len()),
+        Err(e) => println!("failed to set dpi stages: {e}"),
+    }
+}
+
 fn cmd_getpolling(api: &HidApi, registry: &Registry, pid: u16) {
     let Some(device) = open_device(api, registry, pid) else {
         return;
@@ -210,7 +257,9 @@ fn cmd_polling(api: &HidApi, registry: &Registry, pid: u16, hz: u16) {
 fn usage() -> &'static str {
     "usage: ctl <list | serial <pid> | firmware <pid> | battery <pid> | \
 color <pid> <r> <g> <b> [led_id] | brightness <pid> <0-255> [led_id] | \
-dpi <pid> <x> <y> | getdpi <pid> | polling <pid> <hz> | getpolling <pid>>"
+dpi <pid> <x> <y> | getdpi <pid> | getstages <pid> | \
+setstages <pid> <active_1based> <dpi>... | polling <pid> <hz> | \
+getpolling <pid>>"
 }
 
 fn run() -> Result<(), String> {
@@ -290,6 +339,42 @@ fn run() -> Result<(), String> {
         "getdpi" => {
             let pid = parse_pid(args.get(1).ok_or("getdpi requires <pid>")?)?;
             cmd_getdpi(&api, &registry, pid);
+        }
+        "getstages" => {
+            let pid = parse_pid(args.get(1).ok_or("getstages requires <pid>")?)?;
+            cmd_getstages(&api, &registry, pid);
+        }
+        "setstages" => {
+            let pid = parse_pid(args.get(1).ok_or("setstages requires <pid>")?)?;
+            let active: u8 = args
+                .get(2)
+                .ok_or("setstages requires <active_index>")?
+                .parse()
+                .map_err(|e| format!("invalid active index: {e}"))?;
+            let dpis: Vec<u16> = args
+                .get(3..)
+                .unwrap_or_default()
+                .iter()
+                .map(|raw| raw.parse::<u16>().map_err(|e| format!("invalid dpi {raw:?}: {e}")))
+                .collect::<Result<_, _>>()?;
+            // Validate before touching the device, so a bad argument reports
+            // itself instead of hiding behind "is it plugged in?".
+            if dpis.is_empty() {
+                return Err("setstages requires at least one <dpi>".to_string());
+            }
+            if dpis.len() > MAX_STAGES {
+                return Err(format!(
+                    "setstages: {} stages exceeds the device maximum of {MAX_STAGES}",
+                    dpis.len()
+                ));
+            }
+            if active == 0 || active as usize > dpis.len() {
+                return Err(format!(
+                    "setstages: <active> is 1-based and must be within 1..={}, got {active}",
+                    dpis.len()
+                ));
+            }
+            cmd_setstages(&api, &registry, pid, active, &dpis);
         }
         "getpolling" => {
             let pid = parse_pid(args.get(1).ok_or("getpolling requires <pid>")?)?;
