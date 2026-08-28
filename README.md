@@ -69,6 +69,7 @@ code change (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 | Razer DeathAdder V2 Mini | `0x008C` | Mouse | ✓ | 100–8500 | ✓ | — |
 | Razer Basilisk V3 | `0x0099` | Mouse | ✓ | 100–26000 | ✓ | — |
 | Razer BlackWidow V3 | `0x024E` | Keyboard | ✓ | — | ✓ | — |
+| Razer Pro Click V2 Vertical Edition | `0x00C7` (wired) / `0x00C8` (wireless) | Mouse | ✓ | 100–30000 | ✓ | ✓ |
 
 Don't see your device? [Adding it](CONTRIBUTING.md#adding-support-for-a-new-device)
 is straightforward if you can find its USB PID.

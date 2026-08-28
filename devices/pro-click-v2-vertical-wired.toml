@@ -1,0 +1,54 @@
+# Razer Pro Click V2 Vertical Edition (wired)
+# source: OpenRazer daemon hardware/mouse.py class `RazerProClickV2VerticalEditionWired`
+#   USB_PID = 0x00C7, DPI_MAX = 30000, POLL_RATES = [125, 250, 500, 1000],
+#   battery (get_battery / is_charging).
+#   METHODS expose only static / wave / spectrum / none + brightness — this
+#   device has no breathing or reactive effect upstream.
+# source: transaction_id 0x1F — razermouse_driver.c switch tables; every
+#   PRO_CLICK_V2_VERTICAL_EDITION case sets `request.transaction_id.id = 0x1f`.
+# source: wait 31000 µs — razermouse_driver.c razer_get_report() routes this
+#   device to RAZER_NEW_MOUSE_RECEIVER_WAIT_US (razermouse_driver.h).
+# source: LED id 0x00 (ZERO_LED) — razermouse_driver.c uses
+#   razer_chroma_extended_matrix_effect_*(VARSTORE, ZERO_LED, ...) and
+#   razer_chroma_extended_matrix_brightness(VARSTORE, ZERO_LED, ...) for this
+#   device, not LOGO/SCROLL.
+# source: polling — razer_chroma_misc_set_polling_rate() (classic 3-rate
+#   command), not the HyperPolling v2 command. The daemon advertises 250 Hz
+#   (POLL_RATES = [125, 250, 500, 1000]) but the classic wire format has no
+#   250 Hz code in either direction: set_polling_rate() maps 250 to the
+#   `default:` 500 Hz case, and razer_attr_read_poll_rate()'s arguments[0]
+#   table only decodes 0x01/0x02/0x08. 250 Hz is therefore unreachable upstream
+#   too, and a device sitting at 250 Hz reads back as unknown (OpenRazer emits
+#   0). This is an upstream inconsistency, not a porting gap.
+# source: devices.yml (openrazer.github.io/_data/devices.yml) — one published
+#   entry "Pro Click V2 Vertical Edition", pid 00C7 with alias_ids 1532:00C8,
+#   confirming the two PIDs are the wired/wireless transports of one model.
+# note: dpi_min = 100 is NOT from OpenRazer — the daemon has no DPI_MIN
+#   concept, only DPI_MAX. 100 follows the floor the other devices/*.toml
+#   entries in this repo use.
+# note: `onboard` is left false (NOSTORE), matching this crate's conservative
+#   default. Upstream is split for this model: lighting/brightness use VARSTORE
+#   while DPI uses NOSTORE (razer_attr_write_dpi default case). opsrzr uses one
+#   varstore flag for all writes, so NOSTORE keeps DPI faithful and lighting is
+#   reapplied app-side on connect. Set onboard = true if lighting must persist
+#   across a power cycle. Verified on hardware (0x00C8): the device accepts
+#   both a NOSTORE extended-matrix static-colour write and a NOSTORE
+#   brightness write, so the deviation from upstream's VARSTORE is safe here.
+
+name = "Razer Pro Click V2 Vertical Edition (Wired)"
+usb_pid = "0x00C7"
+device_type = "mouse"
+transaction_id = "0x1f"
+wait_us = 31000
+dpi_min = 100
+dpi_max = 30000
+
+[capabilities]
+lighting = true
+dpi = true
+polling_rate = true
+battery = true
+
+[[led_regions]]
+name = "zone"
+id = 0x00

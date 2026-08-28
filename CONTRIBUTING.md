@@ -45,7 +45,15 @@ To add a device:
    modern wireless devices.
 4. Create `devices/<device-name>.toml` following the schema and existing
    files as examples.
-5. Test on real hardware if you own the device, and say so in your PR. If
+5. Add the file to the `SOURCES` list in
+   `src-tauri/src/registry_embed.rs`. Definitions are embedded at compile
+   time, so a TOML that is not listed there never loads — with no error.
+   Update the device count in `embedded_registry_parses_all_sources` too.
+6. Add a row to the supported-device table in `README.md`.
+7. If the device has both a wired PID and a wireless/receiver PID, add an
+   entry for each. They are separate USB devices and the app follows
+   whichever one is currently enumerated.
+8. Test on real hardware if you own the device, and say so in your PR. If
    you cannot test, mark the definition as untested.
 
 Every protocol fact (command bytes, transaction IDs, timings) must trace to
