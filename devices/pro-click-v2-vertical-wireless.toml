@@ -1,0 +1,28 @@
+# Razer Pro Click V2 Vertical Edition (wireless / HyperSpeed receiver)
+# source: OpenRazer daemon hardware/mouse.py class
+#   `RazerProClickV2VerticalEditionWireless` — subclasses the wired class and
+#   only overrides USB_PID = 0x00C8, so every other parameter matches
+#   pro-click-v2-vertical-wired.toml. See that file for the full citations.
+# source: razermouse_driver.c lists WIRELESS and WIRED in the same case group
+#   for transaction id (0x1f), wait (RAZER_NEW_MOUSE_RECEIVER_WAIT_US), DPI,
+#   polling rate, brightness and every matrix effect.
+# note: dpi_min = 100 is NOT from OpenRazer, which has no DPI_MIN concept —
+#   see the wired file for the full explanation.
+
+name = "Razer Pro Click V2 Vertical Edition (Wireless)"
+usb_pid = "0x00C8"
+device_type = "mouse"
+transaction_id = "0x1f"
+wait_us = 31000
+dpi_min = 100
+dpi_max = 30000
+
+[capabilities]
+lighting = true
+dpi = true
+polling_rate = true
+battery = true
+
+[[led_regions]]
+name = "zone"
+id = 0x00

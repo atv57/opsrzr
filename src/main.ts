@@ -74,7 +74,11 @@ const EFFECTS: { value: Effect; label: string; hint: string }[] = [
 const COLOR_EFFECTS: Effect[] = ["static", "breathing", "reactive"];
 const POLLING_RATES = [125, 500, 1000];
 const MAX_STAGES = 5;
-// Devices reject a single-stage cycle, so working state always keeps at least two.
+// Working state keeps at least two stages. Note the original reason given here
+// ("devices reject a single-stage cycle") was wrong: a Pro Click V2 Vertical
+// Edition accepts a 1-stage table once the active-stage byte is 1-based, which
+// it now is. Relaxing this to 1 is a UX change and wants its own commit plus a
+// hardware check on more than one model.
 const MIN_STAGES = 2;
 
 // ---------------------------------------------------------------------------

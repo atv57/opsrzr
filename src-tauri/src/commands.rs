@@ -88,7 +88,8 @@ pub async fn set_dpi(
 
 /// Set the DPI stage table for `pid`. `stages` is a list of `[x, y]` pairs
 /// (max 5); each stage's index is its position in the list. `active` is the
-/// 0-based active-stage index.
+/// 0-based active-stage index, converted to the device's 1-based wire value
+/// in [`DeviceManager::set_dpi_stages`].
 #[tauri::command]
 pub async fn set_dpi_stages(
     pid: u16,
