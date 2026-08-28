@@ -341,8 +341,22 @@ impl DeviceManager {
         )
     }
 
-    /// Set the DPI stage table for `pid` (up to 5 stages; `active` is the
-    /// 0-based active stage index).
+    /// Set the DPI stage table for `pid` (up to 5 stages). `active` is the
+    /// app-side **0-based** index of the stage to activate.
+    ///
+    /// This is the boundary where the app's 0-based domain meets the wire
+    /// format, so the conversion to the device's 1-based active-stage byte
+    /// happens here; `razer_hid` stays a faithful wire-level layer and takes
+    /// the value the device expects.
+    ///
+    /// The two indices in a set-stages packet do not share a base: the
+    /// per-stage number byte is 0-based (razerchromacommon.c
+    /// `razer_chroma_misc_set_dpi_stages()` writes the loop counter `i`
+    /// directly) while the active-stage byte is 1-based. Upstream's driver
+    /// rejects `active_stage > stages_count` rather than `>=`, which only
+    /// admits `1..=count`; a Pro Click V2 Vertical Edition confirmed it on
+    /// hardware, failing a 1-stage write with status 0x03 for active 0 and
+    /// accepting the identical call with active 1.
     pub fn set_dpi_stages(
         &self,
         pid: u16,
@@ -350,9 +364,10 @@ impl DeviceManager {
         active: u8,
     ) -> Result<(), String> {
         let varstore = varstore_for(self.def_for(pid)?);
+        let active_wire = active.saturating_add(1);
         self.with_device(pid, |device| {
             device
-                .set_dpi_stages(varstore, active, stages)
+                .set_dpi_stages(varstore, active_wire, stages)
                 .map_err(|e| e.to_string())
         })
     }

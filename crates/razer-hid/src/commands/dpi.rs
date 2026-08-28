@@ -107,6 +107,16 @@ pub struct DpiStage {
 // source: razerchromacommon.c `razer_chroma_misc_set_dpi_stages()`:
 // arguments[0]=varstore, [1]=active_stage, [2]=count, then per stage:
 // index, x hi, x lo, y hi, y lo, 0, 0 (7 bytes each), up to 5 stages.
+//
+// The two indices in this packet use different bases, which is easy to get
+// wrong. The per-stage `index` byte is 0-based — upstream writes the loop
+// counter `i` straight into it, and so do we. `active_stage` is 1-based:
+// upstream's razer_attr_write_dpi_stages() rejects `active_stage >
+// stages_count` rather than `>=`, admitting only `1..=count`. Confirmed on a
+// Pro Click V2 Vertical Edition (0x00C8): a single-stage write with
+// active_stage 0 was rejected with status 0x03, and the identical call with
+// active_stage 1 succeeded. Callers pass the wire value; the app-side 0-based
+// index is converted in `DeviceManager::set_dpi_stages`.
 fn args_set_stages(varstore: u8, active_stage: u8, stages: &[DpiStage]) -> [u8; STAGES_DATA_SIZE] {
     let mut args = [0u8; STAGES_DATA_SIZE];
     args[0] = varstore;
