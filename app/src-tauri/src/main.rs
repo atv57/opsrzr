@@ -1,5 +1,6 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
+mod hotplug;
 mod settings;
 
 use opsrzr_core::{scan, Capability, Device, Dpi, DpiStages, Effect, HidApi, Kind, LiveEffect};
@@ -9,7 +10,7 @@ use std::sync::Mutex;
 use std::time::Duration;
 use tauri::menu::{Menu, MenuItem};
 use tauri::tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent};
-use tauri::{AppHandle, Emitter, Manager, State, WindowEvent};
+use tauri::{AppHandle, Emitter, Manager, RunEvent, State, WebviewWindowBuilder, WindowEvent};
 use tauri_plugin_autostart::ManagerExt;
 
 const AUTOSTART_ARG: &str = "--autostart";
@@ -155,15 +156,27 @@ fn set_settings(app: AppHandle, prefs: State<Prefs>, settings: SettingsView) -> 
 }
 
 fn sync_tray(app: &AppHandle) {
-    let hidden = app.get_webview_window("main").map(|w| !w.is_visible().unwrap_or(true)).unwrap_or(false);
+    let hidden = app.get_webview_window("main").map(|w| !w.is_visible().unwrap_or(true)).unwrap_or(true);
     let wanted = app.state::<Prefs>().lock().unwrap().close_to_tray || hidden;
     if let Some(tray) = app.tray_by_id(TRAY_ID) {
         let _ = tray.set_visible(wanted);
     }
 }
 
+// the window is destroyed while in the tray so the webview doesn't sit on memory
 fn show_window(app: &AppHandle) {
-    if let Some(w) = app.get_webview_window("main") {
+    let window = match app.get_webview_window("main") {
+        Some(w) => Some(w),
+        None => app
+            .config()
+            .app
+            .windows
+            .first()
+            .and_then(|c| WebviewWindowBuilder::from_config(app, c).ok())
+            .and_then(|b| b.build().ok()),
+    };
+    if let Some(w) = window {
+        let _ = w.set_theme(app.state::<Prefs>().lock().unwrap().window_theme());
         let _ = w.show();
         let _ = w.unminimize();
         let _ = w.set_focus();
@@ -221,7 +234,9 @@ fn main() {
             let stay_hidden = autostarted && prefs.start_in_tray;
             if let Some(w) = app.get_webview_window("main") {
                 let _ = w.set_theme(prefs.window_theme());
-                if !stay_hidden {
+                if stay_hidden {
+                    let _ = w.destroy();
+                } else {
                     let _ = w.show();
                 }
             }
@@ -233,14 +248,15 @@ fn main() {
                     Ok(a) => a,
                     Err(_) => return,
                 };
+                let events = hotplug::watch();
                 let mut last = present_paths(&mut watcher);
-                loop {
-                    std::thread::sleep(Duration::from_millis(1500));
+                while events.recv().is_ok() {
+                    // one plug-in fires an event per interface, so wait for them all
+                    std::thread::sleep(Duration::from_millis(700));
+                    while events.try_recv().is_ok() {}
                     let now = present_paths(&mut watcher);
                     if now != last {
                         last = now;
-                        // give windows a moment to finish adding every interface
-                        std::thread::sleep(Duration::from_millis(700));
                         let state = handle.state::<Shared>();
                         let views = {
                             let mut guard = state.lock().unwrap();
@@ -254,19 +270,28 @@ fn main() {
             });
             Ok(())
         })
-        .on_window_event(|window, event| {
-            if let WindowEvent::CloseRequested { api, .. } = event {
+        .on_window_event(|window, event| match event {
+            WindowEvent::CloseRequested { .. } => {
                 let app = window.app_handle();
-                if app.state::<Prefs>().lock().unwrap().close_to_tray {
-                    api.prevent_close();
-                    let _ = window.hide();
-                    sync_tray(app);
+                if !app.state::<Prefs>().lock().unwrap().close_to_tray {
+                    app.exit(0);
                 }
             }
+            WindowEvent::Destroyed => {
+                if let Some(tray) = window.app_handle().tray_by_id(TRAY_ID) {
+                    let _ = tray.set_visible(true);
+                }
+            }
+            _ => {}
         })
         .invoke_handler(tauri::generate_handler![
             list_devices, rescan, set_dpi, set_stages, set_polling, set_brightness, set_effect, get_settings, set_settings
         ])
-        .run(tauri::generate_context!())
-        .expect("error while running opsrzr");
+        .build(tauri::generate_context!())
+        .expect("error while running opsrzr")
+        .run(|_, event| {
+            if let RunEvent::ExitRequested { code: None, api, .. } = event {
+                api.prevent_exit();
+            }
+        });
 }
