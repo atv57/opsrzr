@@ -939,7 +939,7 @@
    "brightness"
   ],
   "wireless": false,
-  "verified": false,
+  "verified": true,
   "notes": [
    "custom_frame",
    "ext_matrix(0F)",
@@ -1751,15 +1751,15 @@
  },
  {
   "pid": 126,
-  "name": "Razer Mouse Dock",
+  "name": "Razer Mouse Dock Chroma",
   "kind": "dock",
   "transaction_id": 63,
   "dpi_max": null,
   "polling_rates": [],
   "leds": [
    {
-    "id": 5,
-    "name": "Backlight"
+    "id": 0,
+    "name": "Underglow"
    }
   ],
   "capabilities": [
@@ -2452,7 +2452,7 @@
    "battery"
   ],
   "wireless": true,
-  "verified": false,
+  "verified": true,
   "notes": [
    "charging",
    "idle",
@@ -3330,7 +3330,7 @@
   ],
   "leds": [
    {
-    "id": 5,
+    "id": 0,
     "name": "Backlight"
    }
   ],
@@ -3365,7 +3365,7 @@
   ],
   "leds": [
    {
-    "id": 5,
+    "id": 0,
     "name": "Backlight"
    }
   ],
@@ -3378,7 +3378,7 @@
    "brightness"
   ],
   "wireless": true,
-  "verified": false,
+  "verified": true,
   "notes": [
    "charging",
    "ext_matrix(0F)",

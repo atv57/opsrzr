@@ -2,6 +2,8 @@
 
 A small, fully local replacement for Razer Synapse on Windows. No account, no internet, no Razer drivers or background services. Run it and your Razer devices show up.
 
+![opsrzr](docs/screenshot.png)
+
 It talks to devices directly over HID and ships with a catalog of over 300 Razer devices. Devices that aren't in the catalog are still detected and get whatever settings they answer to.
 
 ## Features
@@ -14,7 +16,14 @@ It talks to devices directly over HID and ships with a catalog of over 300 Razer
 - Lives in the tray, optional start at sign-in, dark and light themes
 - Works while Synapse is running
 
-Tested on a DeathAdder V2 Mini. Other devices should work but haven't all been tried yet, so reports are welcome.
+## Tested devices
+
+- DeathAdder V2 Mini
+- DeathAdder Elite
+- DeathAdder V2 X HyperSpeed
+- Pro Click V2 Vertical Edition
+
+Everything else in the catalog should work but hasn't been tried on real hardware yet. If your device works, or doesn't, please open an issue with its name and USB PID.
 
 ## Building
 
