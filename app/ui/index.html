@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>opsrzr</title>
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <span class="brand">opsrzr</span>
+    <div class="actions">
+      <button class="btn" id="rescan" type="button">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8A5.5 5.5 0 1 1 11.9 4.1"/><path d="M13.5 2.5v3.2h-3.2"/></svg>
+        Rescan
+      </button>
+      <button class="btn" id="settings-btn" type="button" aria-pressed="false" aria-controls="panel">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h6.5M12.5 4H14M2 8h1.5M7.5 8H14M2 12h8.5"/><circle cx="10.5" cy="4" r="2"/><circle cx="5.5" cy="8" r="2"/><circle cx="12.5" cy="12" r="2"/></svg>
+        Settings
+      </button>
+    </div>
+  </header>
+
+  <div class="body">
+    <nav class="side" aria-label="Connected devices">
+      <div class="side-h"><span class="lbl">Devices</span><b id="count">Scanning…</b></div>
+      <div id="devices" class="devlist" role="listbox" aria-label="Devices"></div>
+    </nav>
+
+    <main class="main">
+      <section class="panel" id="panel" aria-live="polite"></section>
+    </main>
+  </div>
+</div>
+
+<template id="tpl-empty">
+  <div class="empty">
+    <h1>No Razer devices found</h1>
+    <p>Plug one in and it appears here on its own. If Razer Synapse is running it can hold on to the device; close it, then rescan.</p>
+    <button class="btn" type="button" data-act="rescan">Rescan</button>
+  </div>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

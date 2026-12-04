@@ -1,0 +1,8319 @@
+[
+ {
+  "pid": 19,
+  "name": "Razer Orochi 2011",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 4000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 21,
+  "name": "Razer Naga",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 5600,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "zones=backlight+logo+scroll"
+  ]
+ },
+ {
+  "pid": 22,
+  "name": "Razer DeathAdder 3.5G",
+  "kind": "mouse",
+  "transaction_id": null,
+  "dpi_max": 3500,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_fixed_list",
+   "macro_keys",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 31,
+  "name": "Razer Naga Epic",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 5600,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "dpi_byte",
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "macro_keys",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 32,
+  "name": "Razer Abyssus 1800",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 1800,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "led_legacy(03/00-03)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 36,
+  "name": "Razer Mamba 2012 (Wired)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 37,
+  "name": "Razer Mamba 2012 (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 41,
+  "name": "Razer DeathAdder 3.5G Black",
+  "kind": "mouse",
+  "transaction_id": null,
+  "dpi_max": 3500,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_fixed_list",
+   "macro_keys"
+  ]
+ },
+ {
+  "pid": 46,
+  "name": "Razer Naga 2012",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 5600,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "zones=backlight+logo+scroll"
+  ]
+ },
+ {
+  "pid": 47,
+  "name": "Razer Imperator 2012",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 50,
+  "name": "Razer Ouroboros",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 8200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 52,
+  "name": "Razer Taipan",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 8200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 54,
+  "name": "Razer Naga Hex (Red)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 5600,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 55,
+  "name": "Razer DeathAdder 2013",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "led_legacy(03/00-03)",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 56,
+  "name": "Razer DeathAdder 1800",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 1800,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "led_legacy(03/00-03)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 57,
+  "name": "Razer Orochi 2013",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 62,
+  "name": "Razer Naga Epic Chroma",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 8200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "zones=backlight+scroll"
+  ]
+ },
+ {
+  "pid": 63,
+  "name": "Razer Naga Epic Chroma Dock",
+  "kind": "dock",
+  "transaction_id": 255,
+  "dpi_max": 8200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "zones=backlight+scroll"
+  ]
+ },
+ {
+  "pid": 64,
+  "name": "Razer Naga 2014",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 8200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "macro_keys",
+   "zones=backlight+logo+scroll"
+  ]
+ },
+ {
+  "pid": 65,
+  "name": "Razer Naga Hex",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 5600,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "dpi_byte",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 66,
+  "name": "Razer Abyssus 2014",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 67,
+  "name": "Razer DeathAdder Chroma",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 10000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x00/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 68,
+  "name": "Razer Mamba (Wired)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "one_row_frame(03/0C)",
+   "std_matrix(03/0A)",
+   "zones=backlight"
+  ]
+ },
+ {
+  "pid": 69,
+  "name": "Razer Mamba (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "one_row_frame(03/0C)",
+   "std_matrix(03/0A)",
+   "zones=backlight"
+  ]
+ },
+ {
+  "pid": 70,
+  "name": "Razer Mamba Tournament Edition",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [
+   "dpi"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x00/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "one_row_frame(03/0C)",
+   "std_matrix(03/0A)",
+   "zones=backlight"
+  ]
+ },
+ {
+  "pid": 72,
+  "name": "Razer Orochi (Wired)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 8200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "idle",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "std_matrix(03/0A)",
+   "zones=backlight+scroll"
+  ]
+ },
+ {
+  "pid": 76,
+  "name": "Razer Diamondback Chroma",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [
+   "dpi"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x00/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "one_row_frame(03/0C)",
+   "std_matrix(03/0A)",
+   "zones=backlight"
+  ]
+ },
+ {
+  "pid": 79,
+  "name": "Razer DeathAdder 2000",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 2000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 80,
+  "name": "Razer Naga Hex V2",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x00/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "mouse_ext(03/0D)",
+   "std_matrix(03/0A)",
+   "sw_macros",
+   "zones=backlight+logo+scroll"
+  ]
+ },
+ {
+  "pid": 83,
+  "name": "Razer Naga Chroma",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "mouse_ext(03/0D)",
+   "sw_macros",
+   "zones=backlight+logo+scroll"
+  ]
+ },
+ {
+  "pid": 84,
+  "name": "Razer DeathAdder 3500",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 3500,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 89,
+  "name": "Razer Lancehead (Wired)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 90,
+  "name": "Razer Lancehead (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 91,
+  "name": "Razer Abyssus V2",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 5000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 92,
+  "name": "Razer DeathAdder Elite",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 94,
+  "name": "Razer Abyssus 2000",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 2000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "polling"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "led_legacy(03/00-03)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 96,
+  "name": "Razer Lancehead Tournament Edition",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 98,
+  "name": "Razer Atheris (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 7200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 100,
+  "name": "Razer Basilisk",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 101,
+  "name": "Razer Basilisk Essential",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "macro_keys",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 103,
+  "name": "Razer Naga Trinity",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "macro_keys",
+   "trinity_fx"
+  ]
+ },
+ {
+  "pid": 104,
+  "name": "Razer Firefly Hyperflux",
+  "kind": "mousepad",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 105,
+  "name": "Razer Mamba Hyperflux (Wired)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x00/up0x01/u0x02",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 106,
+  "name": "Razer Abyssus Elite (D.Va Edition)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 7200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 107,
+  "name": "Razer Abyssus Essential",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 7200,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 108,
+  "name": "Razer Mamba Elite",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 110,
+  "name": "Razer DeathAdder Essential",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 111,
+  "name": "Razer Lancehead Wireless (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 112,
+  "name": "Razer Lancehead Wireless (Wired)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 113,
+  "name": "Razer DeathAdder Essential (White Edition)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 114,
+  "name": "Razer Mamba Wireless (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 115,
+  "name": "Razer Mamba Wireless (Wired)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 119,
+  "name": "Razer Pro Click (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 120,
+  "name": "Razer Viper",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 122,
+  "name": "Razer Viper Ultimate (Wired)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 123,
+  "name": "Razer Viper Ultimate (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 124,
+  "name": "Razer DeathAdder V2 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 125,
+  "name": "Razer DeathAdder V2 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 126,
+  "name": "Razer Mouse Dock",
+  "kind": "dock",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 128,
+  "name": "Razer Pro Click (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 131,
+  "name": "Razer Basilisk X HyperSpeed",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 16000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 132,
+  "name": "Razer DeathAdder V2",
+  "kind": "mouse",
+  "transaction_id": 63,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 133,
+  "name": "Razer Basilisk V2",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 134,
+  "name": "Razer Basilisk Ultimate (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 136,
+  "name": "Razer Basilisk Ultimate (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=left+logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 138,
+  "name": "Razer Viper Mini",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 8500,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 140,
+  "name": "Razer DeathAdder V2 Mini",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 8500,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": true,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 141,
+  "name": "Razer Naga Left-Handed Edition 2020",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 16,
+    "name": "Right side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "macro_keys",
+   "sw_macros",
+   "zones=logo+right+scroll"
+  ]
+ },
+ {
+  "pid": 143,
+  "name": "Razer Naga Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "macro_keys",
+   "mouse_ext(03/0D)",
+   "std_matrix(03/0A)",
+   "sw_macros",
+   "trinity_fx",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 144,
+  "name": "Razer Naga Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "macro_keys",
+   "mouse_ext(03/0D)",
+   "std_matrix(03/0A)",
+   "sw_macros",
+   "trinity_fx",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 145,
+  "name": "Razer Viper 8KHz",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 20000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "poll_v2(00/40)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 147,
+  "name": "Razer Naga Classic",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x00/up0x01/u0x02",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 148,
+  "name": "Razer Orochi V2 (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 18000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 149,
+  "name": "Razer Orochi V2 (Bluetooth)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 18000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 150,
+  "name": "Razer Naga X",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 18000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 17,
+    "name": "Left side"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "macro_keys",
+   "sw_macros",
+   "wIndex=3",
+   "zones=left+scroll"
+  ]
+ },
+ {
+  "pid": 152,
+  "name": "Razer DeathAdder Essential (2021)",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 6400,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 153,
+  "name": "Razer Basilisk V3",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 26000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x03/up0x0C/u0x01",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "wIndex=3",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 154,
+  "name": "Razer Pro Click Mini (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 12000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 156,
+  "name": "Razer DeathAdder V2 X HyperSpeed",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 14000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 158,
+  "name": "Razer Viper Mini Signature Edition (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt",
+   "poll_v2(00/40)"
+  ]
+ },
+ {
+  "pid": 159,
+  "name": "Razer Viper Mini Signature Edition (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "dongle_indicator_led",
+   "idle",
+   "low_batt",
+   "poll_v2(00/40)"
+  ]
+ },
+ {
+  "pid": 161,
+  "name": "Razer DeathAdder V2 Lite",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 8500,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 163,
+  "name": "Razer Cobra",
+  "kind": "mouse",
+  "transaction_id": 255,
+  "dpi_max": 8500,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 164,
+  "name": "Razer Mouse Dock Pro",
+  "kind": "dock",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 165,
+  "name": "Razer Viper V2 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 166,
+  "name": "Razer Viper V2 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 167,
+  "name": "Razer Naga V2 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "macro_keys",
+   "mouse_ext(03/0D)",
+   "trinity_fx",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 168,
+  "name": "Razer Naga V2 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "macro_keys",
+   "mouse_ext(03/0D)",
+   "trinity_fx",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 170,
+  "name": "Razer Basilisk V3 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 171,
+  "name": "Razer Basilisk V3 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 172,
+  "name": "Razer Basilisk V3 Pro (Bluetooth)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 175,
+  "name": "Razer Cobra Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 176,
+  "name": "Razer Cobra Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 178,
+  "name": "Razer DeathAdder V3",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "poll_v2(00/40)"
+  ]
+ },
+ {
+  "pid": 179,
+  "name": "Razer HyperPolling Wireless Dongle",
+  "kind": "accessory",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "dongle_indicator_led",
+   "dongle_pairing",
+   "idle",
+   "low_batt",
+   "poll_v2(00/40)"
+  ]
+ },
+ {
+  "pid": 180,
+  "name": "Razer Naga V2 HyperSpeed (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 182,
+  "name": "Razer DeathAdder V3 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 183,
+  "name": "Razer DeathAdder V3 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 184,
+  "name": "Razer Viper V3 HyperSpeed",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 185,
+  "name": "Razer Basilisk V3 X HyperSpeed",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 18000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "needs_driver_mode",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 190,
+  "name": "Razer DeathAdder V4 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 45000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt",
+   "poll_v2(00/40)"
+  ]
+ },
+ {
+  "pid": 191,
+  "name": "Razer DeathAdder V4 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 45000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt",
+   "poll_v2(00/40)"
+  ]
+ },
+ {
+  "pid": 192,
+  "name": "Razer Viper V3 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 193,
+  "name": "Razer Viper V3 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "dongle_indicator_led",
+   "idle",
+   "low_batt",
+   "poll_v2(00/40)"
+  ]
+ },
+ {
+  "pid": 194,
+  "name": "Razer DeathAdder V3 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 195,
+  "name": "Razer DeathAdder V3 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 196,
+  "name": "Razer DeathAdder V3 HyperSpeed (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 26000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 197,
+  "name": "Razer DeathAdder V3 HyperSpeed (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 26000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 199,
+  "name": "Razer Pro Click V2 Vertical Edition (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt",
+   "mouse_ext(03/0D)"
+  ]
+ },
+ {
+  "pid": 200,
+  "name": "Razer Pro Click V2 Vertical Edition (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt",
+   "mouse_ext(03/0D)"
+  ]
+ },
+ {
+  "pid": 203,
+  "name": "Razer Basilisk V3 35K",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x03/up0x0C/u0x01",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "wIndex=3",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 204,
+  "name": "Razer Basilisk V3 Pro 35K (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 205,
+  "name": "Razer Basilisk V3 Pro 35K (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   },
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "zones=logo+scroll"
+  ]
+ },
+ {
+  "pid": 208,
+  "name": "Razer Pro Click V2 (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt",
+   "mouse_ext(03/0D)"
+  ]
+ },
+ {
+  "pid": 209,
+  "name": "Razer Pro Click V2 (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 30000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt",
+   "mouse_ext(03/0D)"
+  ]
+ },
+ {
+  "pid": 211,
+  "name": "Razer Basilisk Mobile (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 18000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 212,
+  "name": "Razer Basilisk Mobile (Receiver)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 18000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 214,
+  "name": "Razer Basilisk V3 Pro 35K Phantom Green Edition (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 215,
+  "name": "Razer Basilisk V3 Pro 35K Phantom Green Edition (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 1,
+    "name": "Scroll wheel"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "idle",
+   "low_batt",
+   "scroll_accel",
+   "scroll_mode",
+   "smart_reel",
+   "zones=scroll"
+  ]
+ },
+ {
+  "pid": 216,
+  "name": "Razer Basilisk V3 Pro 35K Phantom Green Edition (Bluetooth)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if?/up0x01/u0x02",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 218,
+  "name": "Razer Cobra HyperSpeed (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 26000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 219,
+  "name": "Razer Cobra HyperSpeed (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 26000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 4,
+    "name": "Logo"
+   }
+  ],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "ext_matrix(0F)",
+   "idle",
+   "low_batt",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 222,
+  "name": "Razer Viper V3 Pro SE (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 223,
+  "name": "Razer Viper V3 Pro SE (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": 35000,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [],
+  "capabilities": [
+   "dpi",
+   "dpi_stages",
+   "polling",
+   "battery"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "idle",
+   "low_batt"
+  ]
+ },
+ {
+  "pid": 226,
+  "name": "Razer Basilisk V4 Pro (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 227,
+  "name": "Razer Basilisk V4 Pro (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 231,
+  "name": "Razer Naga Pro V3 (Wired)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if?/up0x01/u0x03",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 232,
+  "name": "Razer Naga Pro V3 (Wireless)",
+  "kind": "mouse",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if?/up0x01/u0x03",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 269,
+  "name": "Razer BlackWidow Ultimate 2012",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 270,
+  "name": "Razer BlackWidow Stealth Edition",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 271,
+  "name": "Razer Anansi",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 273,
+  "name": "Razer Nostromo",
+  "kind": "keypad",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "profile_leds",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 275,
+  "name": "Razer Orbweaver",
+  "kind": "keypad",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "profile_leds",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 280,
+  "name": "Razer Deathstalker (Essential)",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 282,
+  "name": "Razer BlackWidow Ultimate 2013",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 283,
+  "name": "Razer BlackWidow Stealth",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 284,
+  "name": "Razer BlackWidow Tournament Edition 2014",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 513,
+  "name": "Razer Tartarus",
+  "kind": "keypad",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "profile_leds",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 514,
+  "name": "Razer Deathstalker Expert",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 515,
+  "name": "Razer BlackWidow Chroma",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 516,
+  "name": "Razer DeathStalker Chroma",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "one_row_frame(03/0C)",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 517,
+  "name": "Razer Blade Stealth",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "fn_toggle",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 519,
+  "name": "Razer Orbweaver Chroma",
+  "kind": "keypad",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "needs_driver_mode",
+   "profile_leds",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 520,
+  "name": "Razer Tartarus Chroma",
+  "kind": "keypad",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "profile_leds",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 521,
+  "name": "Razer BlackWidow Chroma Tournament Edition",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 527,
+  "name": "Razer Blade Stealth (QHD)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "fn_toggle",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 528,
+  "name": "Razer Blade Pro (Late 2016)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 529,
+  "name": "Razer BlackWidow Chroma (Overwatch)",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 532,
+  "name": "Razer BlackWidow Ultimate 2016",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 533,
+  "name": "Razer Core",
+  "kind": "accessory",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x00/up0xFF00/u0x01",
+   "led_legacy(03/00-03)",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 534,
+  "name": "Razer BlackWidow X Chroma",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 535,
+  "name": "Razer BlackWidow X Ultimate",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 538,
+  "name": "Razer BlackWidow X Chroma Tournament Edition",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 542,
+  "name": "Razer Ornata Chroma",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 543,
+  "name": "Razer Ornata",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 544,
+  "name": "Razer Blade Stealth (Late 2016)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "fn_toggle",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 545,
+  "name": "Razer BlackWidow Chroma V2",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 548,
+  "name": "Razer Blade (Late 2016)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "fn_toggle",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 549,
+  "name": "Razer Blade Pro (2017)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 550,
+  "name": "Razer Huntsman Elite",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 551,
+  "name": "Razer Huntsman",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 552,
+  "name": "Razer BlackWidow Elite",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 554,
+  "name": "Razer Cynosa Chroma",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 555,
+  "name": "Razer Tartarus V2",
+  "kind": "keypad",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "macro_led",
+   "needs_driver_mode",
+   "profile_leds",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 556,
+  "name": "Razer Cynosa Chroma Pro",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 557,
+  "name": "Razer Blade Stealth (Mid 2017)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "fn_toggle",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 559,
+  "name": "Razer Blade Pro FullHD (2017)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 562,
+  "name": "Razer Blade Stealth (Late 2017)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "fn_toggle",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 563,
+  "name": "Razer Blade 15 (2018)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 564,
+  "name": "Razer Blade Pro (2019)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 565,
+  "name": "Razer BlackWidow Lite",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 567,
+  "name": "Razer BlackWidow Essential",
+  "kind": "keyboard",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 569,
+  "name": "Razer Blade Stealth (2019)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 570,
+  "name": "Razer Blade 15 (2019) Advanced",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 571,
+  "name": "Razer Blade 15 (2018) Base Model",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 575,
+  "name": "Razer Cynosa Lite",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 576,
+  "name": "Razer Blade 15 (2018) Mercury",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 577,
+  "name": "Razer BlackWidow 2019",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 579,
+  "name": "Razer Huntsman Tournament Edition",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 580,
+  "name": "Razer Tartarus Pro",
+  "kind": "keypad",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_keys",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 581,
+  "name": "Razer Blade 15 (Mid 2019) Mercury White",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 582,
+  "name": "Razer Blade 15 (2019) Base Model",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 586,
+  "name": "Razer Blade Stealth (Late 2019)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 587,
+  "name": "Razer Blade Advanced (Late 2019)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 588,
+  "name": "Razer Blade Pro (Late 2019)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 589,
+  "name": "Razer Blade 15 Studio Edition (2019)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 590,
+  "name": "Razer BlackWidow V3",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 594,
+  "name": "Razer Blade Stealth (Early 2020)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 595,
+  "name": "Razer Blade 15 Advanced (2020)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 596,
+  "name": "Razer Blade laptop keyboard",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 597,
+  "name": "Razer Blade 15 Base (Early 2020)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 598,
+  "name": "Razer Blade Pro (Early 2020)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 599,
+  "name": "Razer Huntsman Mini",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 600,
+  "name": "Razer BlackWidow V3 Mini HyperSpeed (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 601,
+  "name": "Razer Blade Stealth (Late 2020)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 602,
+  "name": "Razer BlackWidow V3 Pro (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 603,
+  "name": "Razer BlackWidow V3 Pro (Bluetooth)",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 604,
+  "name": "Razer BlackWidow V3 Pro (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "dock_charge_effect",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "low_batt",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 605,
+  "name": "Razer Ornata V2",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 606,
+  "name": "Razer Cynosa V2",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 611,
+  "name": "Razer Blade laptop keyboard",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 612,
+  "name": "Razer Blade laptop keyboard",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 613,
+  "name": "Razer Blade laptop keyboard",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 614,
+  "name": "Razer Huntsman V2 Analog",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "kbd_layout",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 616,
+  "name": "Razer Blade 15 Base (Late 2020)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 617,
+  "name": "Razer Huntsman Mini (JP)",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 618,
+  "name": "Razer Book 13 (2020)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 619,
+  "name": "Razer Huntsman V2 Tenkeyless",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "keyswitch_opt",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "poll_v2(00/40)",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 620,
+  "name": "Razer Huntsman V2",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "keyswitch_opt",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "poll_v2(00/40)",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 621,
+  "name": "Razer Blade 15 Advanced (Early 2021)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 622,
+  "name": "Razer Blade 17 Pro (Early 2021)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 623,
+  "name": "Razer Blade 15 Base (Early 2021)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 624,
+  "name": "Razer Blade 14 (2021)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 625,
+  "name": "Razer BlackWidow V3 Mini HyperSpeed (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 630,
+  "name": "Razer Blade 15 Advanced (Mid 2021)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 633,
+  "name": "Razer Blade 17 Pro (Mid 2021)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 634,
+  "name": "Razer Blade 15 Base (2022)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "ext_matrix(0F)",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 635,
+  "name": "Razer device",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 642,
+  "name": "Razer Huntsman Mini Analog",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "kbd_layout",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 645,
+  "name": "Razer Blade laptop keyboard",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 647,
+  "name": "Razer BlackWidow V4",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "poll_v2(00/40)",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 650,
+  "name": "Razer Blade 15 Advanced (Early 2022)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 651,
+  "name": "Razer Blade 17 (2022)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 652,
+  "name": "Razer Blade 14 (2022)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 653,
+  "name": "Razer BlackWidow V4 Pro",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "poll_v2(00/40)",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 655,
+  "name": "Razer Ornata V3",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 656,
+  "name": "Razer DeathStalker V2 Pro (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 658,
+  "name": "Razer DeathStalker V2 Pro (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 659,
+  "name": "Razer BlackWidow V4 X",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 660,
+  "name": "Razer Ornata V3 X",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 661,
+  "name": "Razer DeathStalker V2",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 662,
+  "name": "Razer DeathStalker V2 Pro TKL (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 664,
+  "name": "Razer DeathStalker V2 Pro TKL (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 669,
+  "name": "Razer Blade 14 (2023)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 670,
+  "name": "Razer Blade 15 (2023)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 671,
+  "name": "Razer Blade 16 (2023)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 672,
+  "name": "Razer Blade 18 (2023)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 673,
+  "name": "Razer Ornata V3",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 674,
+  "name": "Razer Ornata V3 X",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros"
+  ]
+ },
+ {
+  "pid": 675,
+  "name": "Razer Ornata V3 Tenkeyless",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 677,
+  "name": "Razer BlackWidow V4 75%",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x01/u0x00",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "poll_v2(00/40)",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 678,
+  "name": "Razer Huntsman V3 Pro",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "kbd_layout",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 679,
+  "name": "Razer Huntsman V3 Pro TKL",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "kbd_layout",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 688,
+  "name": "Razer Huntsman V3 Pro Mini",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "kbd_layout",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 691,
+  "name": "Razer Blackwidow V4 Pro 75% (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 692,
+  "name": "Razer Blackwidow V4 Pro 75% (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x02/up0x01/u0x02",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 694,
+  "name": "Razer Blade 14 (2024)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 695,
+  "name": "Razer Blade laptop keyboard",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 696,
+  "name": "Razer Blade 18 (2024)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 697,
+  "name": "Razer BlackWidow V4 Mini HyperSpeed (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 698,
+  "name": "Razer BlackWidow V4 Mini HyperSpeed (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 706,
+  "name": "Razer device",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 709,
+  "name": "Razer Blade 14 (2025)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 710,
+  "name": "Razer Blade 16 (2025)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 711,
+  "name": "Razer Blade 18 (2025)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 713,
+  "name": "Razer device",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 717,
+  "name": "Razer Joro",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 719,
+  "name": "Razer Huntsman V3 Pro 8KHz",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "kbd_layout",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 722,
+  "name": "Razer Blackwidow V4 Low Profile TKL (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x02/up0x01/u0x02",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 724,
+  "name": "Razer Blackwidow V4 Low Profile TKL (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 725,
+  "name": "Razer BlackWidow V4 Tenkeyless HyperSpeed (Wireless)",
+  "kind": "keyboard",
+  "transaction_id": 159,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "poll_v2(00/40)",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 727,
+  "name": "Razer BlackWidow V4 Tenkeyless HyperSpeed (Wired)",
+  "kind": "keyboard",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [
+   125,
+   500,
+   1000
+  ],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "battery",
+   "lighting",
+   "brightness"
+  ],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "charging",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x03/up0x0C/u0x01",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "poll_v2(00/40)",
+   "wIndex=3"
+  ]
+ },
+ {
+  "pid": 736,
+  "name": "Razer Blade 16 (2026)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 737,
+  "name": "Razer Blade 18 (2026)",
+  "kind": "laptop",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "blade_brightness(0E/04)",
+   "custom_frame",
+   "led_legacy(03/00-03)",
+   "needs_driver_mode",
+   "std_matrix(03/0A)",
+   "zones=logo"
+  ]
+ },
+ {
+  "pid": 740,
+  "name": "Razer Huntsman V3 HE Magnetic Mini",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 777,
+  "name": "Razer|Sanrio wireless headset (CN)",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "ble_kitty_name_match"
+  ]
+ },
+ {
+  "pid": 1281,
+  "name": "Razer Kraken 7.1",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:Kraken"
+  ]
+ },
+ {
+  "pid": 1284,
+  "name": "Razer Kraken 7.1 Chroma",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x03/up0x0C/u0x01",
+   "kraken_mem",
+   "orgb:Kraken"
+  ]
+ },
+ {
+  "pid": 1286,
+  "name": "Razer Kraken 7.1",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:Kraken"
+  ]
+ },
+ {
+  "pid": 1296,
+  "name": "Razer Kraken 7.1 V2",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x03/up0x0C/u0x01",
+   "kraken_mem",
+   "orgb:Kraken"
+  ]
+ },
+ {
+  "pid": 1303,
+  "name": "Razer Nommo Chroma",
+  "kind": "accessory",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x00"
+  ]
+ },
+ {
+  "pid": 1304,
+  "name": "Razer Nommo Pro",
+  "kind": "accessory",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x00"
+  ]
+ },
+ {
+  "pid": 1312,
+  "name": "Razer Kraken Tournament Edition",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "kraken_mem"
+  ]
+ },
+ {
+  "pid": 1319,
+  "name": "Razer Kraken Ultimate",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x03/up0x0C/u0x01",
+   "kraken_mem",
+   "orgb:Kraken"
+  ]
+ },
+ {
+  "pid": 1328,
+  "name": "Razer Kraken BT Kitty Edition",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "ble_kitty_name_match"
+  ]
+ },
+ {
+  "pid": 1330,
+  "name": "Razer Leviathan V2",
+  "kind": "accessory",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x02/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 1331,
+  "name": "Razer Kraken V3 HyperSense",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:KrakenV3",
+   "orgb:none"
+  ]
+ },
+ {
+  "pid": 1332,
+  "name": "Razer Kraken BT - Hello Kitty and Friends Ed",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "ble_kitty_name_match"
+  ]
+ },
+ {
+  "pid": 1335,
+  "name": "Razer Kraken V3 X",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:KrakenV3",
+   "orgb:none"
+  ]
+ },
+ {
+  "pid": 1353,
+  "name": "Razer Kraken V3",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:KrakenV3",
+   "orgb:none"
+  ]
+ },
+ {
+  "pid": 1354,
+  "name": "Razer Leviathan V2 X",
+  "kind": "accessory",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x00/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 1364,
+  "name": "Razer Kraken Kitty V2 Pro",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x03/up0x0C/u0x01",
+   "orgb:KrakenV3",
+   "orgb:none"
+  ]
+ },
+ {
+  "pid": 1376,
+  "name": "Razer Kraken Kitty V2",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x03/up0x0C/u0x01",
+   "kraken_mem",
+   "orgb:Kraken"
+  ]
+ },
+ {
+  "pid": 1378,
+  "name": "Razer Kraken Kitty V2 BT",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "ble_kitty_name_match"
+  ]
+ },
+ {
+  "pid": 1387,
+  "name": "Razer Kraken V4 (Wired)",
+  "kind": "headset",
+  "transaction_id": 96,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x05/up0xFF14/u0x01",
+   "orgb:KrakenV4",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 1388,
+  "name": "Razer Kraken V4 (Wireless)",
+  "kind": "headset",
+  "transaction_id": 96,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x05/up0xFF14/u0x01",
+   "orgb:KrakenV4",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 1406,
+  "name": "Kraken Kitty V2 BT Hello Kitty",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "ble_kitty_name_match"
+  ]
+ },
+ {
+  "pid": 1407,
+  "name": "Razer|Sanrio wireless headset V2 (CN)",
+  "kind": "headset",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "ble_kitty_name_match"
+  ]
+ },
+ {
+  "pid": 1415,
+  "name": "Razer Kraken Kitty V3 Pro (Wired)",
+  "kind": "headset",
+  "transaction_id": 96,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x05/up0xFF14/u0x01",
+   "orgb:KrakenV4",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 1416,
+  "name": "Razer Kraken Kitty V3 Pro (Wireless)",
+  "kind": "headset",
+  "transaction_id": 96,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": true,
+  "verified": false,
+  "notes": [
+   "hid:if0x05/up0xFF14/u0x01",
+   "orgb:KrakenV4",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 2596,
+  "name": "Razer BlackWidow V3 Tenkeyless",
+  "kind": "keyboard",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "game_mode",
+   "hid:if0x02/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "macro_led",
+   "needs_driver_mode",
+   "sw_macros",
+   "wIndex=2"
+  ]
+ },
+ {
+  "pid": 3072,
+  "name": "Razer Firefly",
+  "kind": "mousepad",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x00/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "one_row_frame(03/0C)",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 3073,
+  "name": "Razer Goliathus",
+  "kind": "mousepad",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3074,
+  "name": "Razer Goliathus Extended",
+  "kind": "mousepad",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3076,
+  "name": "Razer Firefly V2",
+  "kind": "mousepad",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3077,
+  "name": "Razer Strider Chroma",
+  "kind": "mousepad",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3078,
+  "name": "Razer Goliathus Chroma 3XL",
+  "kind": "mousepad",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3080,
+  "name": "Razer Firefly V2 Pro",
+  "kind": "mousepad",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3337,
+  "name": "Razer device",
+  "kind": "unknown",
+  "transaction_id": null,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": []
+ },
+ {
+  "pid": 3843,
+  "name": "Razer Tiamat 7.1 V2",
+  "kind": "headset",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x00/up?/u?",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 3847,
+  "name": "Razer Chroma Mug Holder",
+  "kind": "accessory",
+  "transaction_id": 255,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "hid:if0x00/up0x01/u0x02",
+   "led_legacy(03/00-03)",
+   "mug_detect",
+   "one_row_frame(03/0C)",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 3848,
+  "name": "Razer Base Station Chroma",
+  "kind": "dock",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3849,
+  "name": "Razer Chroma HDK",
+  "kind": "accessory",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x02/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3853,
+  "name": "Razer Laptop Stand Chroma",
+  "kind": "dock",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 3854,
+  "name": "Razer Chroma PC Case Lighting Kit",
+  "kind": "accessory",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x02/up0x01/u0x02",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 3858,
+  "name": "Razer Raptor 27",
+  "kind": "accessory",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "ext_matrix(0F)"
+  ]
+ },
+ {
+  "pid": 3859,
+  "name": "Lian Li O11 Dynamic - Razer Edition",
+  "kind": "accessory",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x02/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3863,
+  "name": "Razer Tomahawk ATX",
+  "kind": "accessory",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)"
+  ]
+ },
+ {
+  "pid": 3865,
+  "name": "Razer Kraken Kitty Edition",
+  "kind": "headset",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x01/up0x01/u0x03"
+  ]
+ },
+ {
+  "pid": 3866,
+  "name": "Razer Core X Chroma",
+  "kind": "accessory",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x02/up0x01/u0x02",
+   "std_matrix(03/0A)"
+  ]
+ },
+ {
+  "pid": 3867,
+  "name": "Razer Seiren Emote",
+  "kind": "accessory",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if?/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 3869,
+  "name": "Razer Mouse Bungee V3 Chroma",
+  "kind": "dock",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3871,
+  "name": "Razer Chroma Addressable RGB Controller",
+  "kind": "accessory",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "argb_channels",
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up?/u?",
+   "orgb:ARGB"
+  ]
+ },
+ {
+  "pid": 3872,
+  "name": "Razer Base Station V2 Chroma",
+  "kind": "dock",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3873,
+  "name": "Razer Thunderbolt 4 Dock Chroma",
+  "kind": "dock",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x01/up0x0C/u0x01"
+  ]
+ },
+ {
+  "pid": 3878,
+  "name": "Razer Charging Pad Chroma",
+  "kind": "dock",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x0C/u0x01",
+   "zones=charging+fast_charging+fully_charged"
+  ]
+ },
+ {
+  "pid": 3883,
+  "name": "Razer Laptop Stand Chroma V2",
+  "kind": "dock",
+  "transaction_id": 31,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [
+   {
+    "id": 5,
+    "name": "Backlight"
+   }
+  ],
+  "capabilities": [
+   "lighting",
+   "brightness"
+  ],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "custom_frame",
+   "ext_matrix(0F)",
+   "hid:if0x00/up0x01/u0x02"
+  ]
+ },
+ {
+  "pid": 3893,
+  "name": "Razer Hanbo Chroma",
+  "kind": "accessory",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if0x00/up0xFF00/u0x01",
+   "orgb:Hanbo",
+   "orgb:extended"
+  ]
+ },
+ {
+  "pid": 3922,
+  "name": "Razer Thunderbolt 5 Dock Chroma",
+  "kind": "dock",
+  "transaction_id": 63,
+  "dpi_max": null,
+  "polling_rates": [],
+  "leds": [],
+  "capabilities": [],
+  "wireless": false,
+  "verified": false,
+  "notes": [
+   "hid:if?/up0x0C/u0x01",
+   "orgb:extended"
+  ]
+ }
+]
